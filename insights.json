@@ -8,7 +8,15 @@
         },
         {
           "count" : 1,
+          "source" : "Monochrome"
+        },
+        {
+          "count" : 1,
           "source" : "Time and Tide"
+        },
+        {
+          "count" : 1,
+          "source" : "WatchForum.com"
         },
         {
           "count" : 1,
@@ -16,14 +24,14 @@
         }
       ],
       "id" : "a-lange-sohne",
-      "mentions" : 5,
-      "previousSentiment" : 0.6850672648480162,
-      "scoredMentions" : 4,
-      "sentiment" : 0.44822877556812024,
+      "mentions" : 7,
+      "previousSentiment" : 0.44822877556812035,
+      "scoredMentions" : 6,
+      "sentiment" : 0.4674234699772049,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "A. Lange &#038; Söhne Upgrades the Datograph Perpetual",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/10\/lange-datograph-perpetual-diamonds-bracelet.html"
+        "source" : "Monochrome",
+        "title" : "Hands-on – A. Lange &#038; Söhne Saxonia Annual Calendar with Its New Reduced Diameter",
+        "url" : "https:\/\/monochrome-watches.com\/a-lange-sohne-saxonia-annual-calendar-36mm-review-price\/"
       }
     },
     {
@@ -67,12 +75,13 @@
       "id" : "armin-strom",
       "label" : "Armin Strom",
       "mentions" : 9,
+      "previousSentiment" : 0.27653428291720333,
       "scoredMentions" : 8,
       "sentiment" : 0.2765342829172033,
       "topArticle" : {
-        "source" : "Monochrome",
-        "title" : "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
-        "url" : "https:\/\/monochrome-watches.com\/hands-on-video-review-armin-strom-tribute-squared-palladium-independent-watchmaking-price-specs\/"
+        "source" : "Watches by SJX",
+        "title" : "Striking Improvement: Armin Strom's Minute Repeater Resonance 12:59",
+        "url" : "https:\/\/watchesbysjx.com\/2026\/10\/armin-strom-minute-repeater-resonance-1259-first-edition.html"
       }
     },
     {
@@ -88,11 +97,16 @@
         {
           "count" : 1,
           "source" : "WatchForum.com"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/MicrobrandWatches"
         }
       ],
       "id" : "atelier-wen",
-      "mentions" : 4,
-      "scoredMentions" : 2
+      "mentions" : 5,
+      "scoredMentions" : 4,
+      "sentiment" : 0.11118862406369295
     },
     {
       "contributors" : [
@@ -122,15 +136,10 @@
         }
       ],
       "id" : "audemars-piguet",
-      "mentions" : 23,
-      "previousSentiment" : 0.07033901472575958,
+      "mentions" : 24,
+      "previousSentiment" : 0.12634515435900534,
       "scoredMentions" : 14,
-      "sentiment" : 0.12634515435900534,
-      "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/watch-spotting-at-the-hodinkee-happy-hour-november-2026"
-      }
+      "sentiment" : 0.12634515435900534
     },
     {
       "contributors" : [
@@ -166,10 +175,18 @@
       "mentions" : 8,
       "previousSentiment" : 0.08042129575386633,
       "scoredMentions" : 5,
-      "sentiment" : 0.08042129575386632
+      "sentiment" : 0.08042129575386633
     },
     {
       "contributors" : [
+        {
+          "count" : 5,
+          "source" : "r\/MicrobrandWatches"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/affordablewatches"
+        },
         {
           "count" : 2,
           "source" : "Hodinkee"
@@ -185,21 +202,13 @@
         {
           "count" : 2,
           "source" : "r\/ChineseWatches"
-        },
-        {
-          "count" : 2,
-          "source" : "r\/MicrobrandWatches"
-        },
-        {
-          "count" : 2,
-          "source" : "r\/Watches"
         }
       ],
       "id" : "baltic",
-      "mentions" : 18,
-      "previousSentiment" : 0.21634792423141852,
-      "scoredMentions" : 15,
-      "sentiment" : 0.24128611322244
+      "mentions" : 22,
+      "previousSentiment" : 0.24128611322244,
+      "scoredMentions" : 19,
+      "sentiment" : 0.23079579917370874
     },
     {
       "contributors" : [
@@ -228,7 +237,7 @@
     {
       "contributors" : [
         {
-          "count" : 23,
+          "count" : 24,
           "source" : "r\/Tudor"
         },
         {
@@ -249,19 +258,14 @@
         },
         {
           "count" : 1,
-          "source" : "Worn & Wound"
+          "source" : "WatchUSeek"
         }
       ],
       "id" : "black-bay",
-      "mentions" : 32,
-      "previousSentiment" : 0.05341264616867354,
-      "scoredMentions" : 16,
-      "sentiment" : 0.17005821117653974,
-      "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/watch-spotting-at-the-hodinkee-happy-hour-november-2026"
-      }
+      "mentions" : 34,
+      "previousSentiment" : 0.17005821117653971,
+      "scoredMentions" : 18,
+      "sentiment" : 0.17302494387881204
     },
     {
       "contributors" : [
@@ -303,6 +307,10 @@
           "source" : "Watches by SJX"
         },
         {
+          "count" : 2,
+          "source" : "r\/Watches"
+        },
+        {
           "count" : 1,
           "source" : "Hodinkee"
         },
@@ -317,17 +325,13 @@
         {
           "count" : 1,
           "source" : "Worn & Wound"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/Watches"
         }
       ],
       "id" : "breguet",
-      "mentions" : 11,
+      "mentions" : 12,
       "previousSentiment" : 0.411383458833657,
-      "scoredMentions" : 10,
-      "sentiment" : 0.411383458833657,
+      "scoredMentions" : 11,
+      "sentiment" : 0.41740580432834934,
       "topArticle" : {
         "source" : "Hodinkee",
         "title" : "Introducing: Bangalore Watch Company Epoch (Live Pics)",
@@ -337,7 +341,7 @@
     {
       "contributors" : [
         {
-          "count" : 42,
+          "count" : 43,
           "source" : "r\/Breitling"
         },
         {
@@ -349,23 +353,23 @@
           "source" : "Time and Tide"
         },
         {
+          "count" : 3,
+          "source" : "WatchUSeek"
+        },
+        {
           "count" : 2,
           "source" : "WatchForum.com"
         },
         {
           "count" : 1,
           "source" : "The Watch Forum"
-        },
-        {
-          "count" : 1,
-          "source" : "Watches by SJX"
         }
       ],
       "id" : "breitling",
-      "mentions" : 62,
-      "previousSentiment" : 0.3217828138898989,
-      "scoredMentions" : 31,
-      "sentiment" : 0.27481441541556867
+      "mentions" : 66,
+      "previousSentiment" : 0.2748144154155686,
+      "scoredMentions" : 33,
+      "sentiment" : 0.2628538246942289
     },
     {
       "contributors" : [
@@ -393,22 +397,22 @@
       "id" : "bremont",
       "label" : "Bremont",
       "mentions" : 7,
-      "previousSentiment" : -0.01192664777394389,
+      "previousSentiment" : 0.07952756624203172,
       "scoredMentions" : 4,
       "sentiment" : 0.07952756624203174
     },
     {
       "contributors" : [
         {
-          "count" : 4,
+          "count" : 5,
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "Worn & Wound"
         },
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "r\/affordablewatches"
         },
         {
@@ -416,25 +420,30 @@
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 1,
-          "source" : "WatchForum.com"
+          "count" : 2,
+          "source" : "r\/Watches"
         },
         {
           "count" : 1,
-          "source" : "r\/JapaneseWatches"
+          "source" : "WatchForum.com"
         }
       ],
       "id" : "bulova",
       "label" : "Bulova",
-      "mentions" : 16,
-      "previousSentiment" : 0.35611056805619345,
-      "scoredMentions" : 8,
-      "sentiment" : 0.34330791004025374
+      "mentions" : 20,
+      "previousSentiment" : 0.3433079100402538,
+      "scoredMentions" : 12,
+      "sentiment" : 0.3843019534526704,
+      "topArticle" : {
+        "source" : "Worn & Wound",
+        "title" : "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
+        "url" : "https:\/\/wornandwound.com\/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more\/"
+      }
     },
     {
       "contributors" : [
         {
-          "count" : 12,
+          "count" : 13,
           "source" : "r\/Watches"
         },
         {
@@ -459,49 +468,53 @@
         }
       ],
       "id" : "cartier",
-      "mentions" : 46,
-      "previousSentiment" : 0.2582968613783664,
-      "scoredMentions" : 35,
-      "sentiment" : 0.2369826653389845
+      "mentions" : 49,
+      "previousSentiment" : 0.23698266533898443,
+      "scoredMentions" : 37,
+      "sentiment" : 0.2475223394176545
     },
     {
       "contributors" : [
         {
-          "count" : 69,
+          "count" : 79,
           "source" : "r\/casio"
         },
         {
-          "count" : 23,
+          "count" : 25,
           "source" : "r\/gshock"
         },
         {
-          "count" : 10,
+          "count" : 19,
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 6,
+          "count" : 7,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 5,
+          "source" : "r\/WatchesCirclejerk"
         },
         {
           "count" : 4,
           "source" : "r\/JapaneseWatches"
-        },
-        {
-          "count" : 3,
-          "source" : "Fratello"
         }
       ],
       "id" : "casio",
-      "mentions" : 129,
-      "previousSentiment" : 0.32597048589718597,
-      "scoredMentions" : 85,
-      "sentiment" : 0.2879177225031847
+      "mentions" : 155,
+      "previousSentiment" : 0.2879177225031847,
+      "scoredMentions" : 103,
+      "sentiment" : 0.24635193099305852
     },
     {
       "contributors" : [
         {
-          "count" : 4,
+          "count" : 5,
           "source" : "aBlogtoWatch"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/Longines"
         },
         {
           "count" : 2,
@@ -513,10 +526,6 @@
         },
         {
           "count" : 1,
-          "source" : "r\/Longines"
-        },
-        {
-          "count" : 1,
           "source" : "r\/Watches"
         },
         {
@@ -525,16 +534,25 @@
         }
       ],
       "id" : "chopard",
-      "mentions" : 10,
-      "previousSentiment" : 0.144750114952214,
-      "scoredMentions" : 6,
-      "sentiment" : 0.2738302694450442
+      "mentions" : 13,
+      "previousSentiment" : 0.2738302694450442,
+      "scoredMentions" : 8,
+      "sentiment" : 0.3657206272382754,
+      "topArticle" : {
+        "source" : "aBlogtoWatch",
+        "title" : "Chopard's 2026 Holiday Season Watch Gift Guide For Both Him &#038; Her",
+        "url" : "https:\/\/www.ablogtowatch.com\/chopards-2026-holiday-season-watch-gift-guide-for-both-him-her\/"
+      }
     },
     {
       "contributors" : [
         {
           "count" : 5,
           "source" : "Time and Tide"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/MicrobrandWatches"
         },
         {
           "count" : 2,
@@ -551,17 +569,13 @@
         {
           "count" : 1,
           "source" : "Worn & Wound"
-        },
-        {
-          "count" : 1,
-          "source" : "aBlogtoWatch"
         }
       ],
       "id" : "christopher-ward",
-      "mentions" : 14,
+      "mentions" : 16,
       "previousSentiment" : 0.4520249342714858,
-      "scoredMentions" : 11,
-      "sentiment" : 0.4520249342714859,
+      "scoredMentions" : 13,
+      "sentiment" : 0.4524986247382198,
       "topArticle" : {
         "source" : "Time and Tide",
         "title" : "Christopher Ward expands its core range with new C63 Sealander Chronograph, featuring some fresh panda dials",
@@ -571,20 +585,20 @@
     {
       "contributors" : [
         {
-          "count" : 23,
+          "count" : 27,
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 12,
+          "count" : 13,
           "source" : "r\/JapaneseWatches"
+        },
+        {
+          "count" : 11,
+          "source" : "r\/Watches"
         },
         {
           "count" : 7,
           "source" : "aBlogtoWatch"
-        },
-        {
-          "count" : 7,
-          "source" : "r\/Watches"
         },
         {
           "count" : 7,
@@ -596,10 +610,10 @@
         }
       ],
       "id" : "citizen",
-      "mentions" : 76,
-      "previousSentiment" : 0.28279240063439454,
-      "scoredMentions" : 46,
-      "sentiment" : 0.3134388158980149
+      "mentions" : 86,
+      "previousSentiment" : 0.31343881589801487,
+      "scoredMentions" : 52,
+      "sentiment" : 0.27501464144107873
     },
     {
       "contributors" : [
@@ -621,18 +635,18 @@
         },
         {
           "count" : 1,
-          "source" : "r\/Watches"
+          "source" : "WatchUSeek"
         },
         {
           "count" : 1,
-          "source" : "r\/WatchesCirclejerk"
+          "source" : "r\/Watches"
         }
       ],
       "id" : "datejust",
-      "mentions" : 20,
-      "previousSentiment" : -0.0335382472061449,
-      "scoredMentions" : 10,
-      "sentiment" : 0.09960497745685273
+      "mentions" : 21,
+      "previousSentiment" : 0.0996049774568527,
+      "scoredMentions" : 12,
+      "sentiment" : 0.08434110187459731
     },
     {
       "contributors" : [
@@ -663,13 +677,13 @@
       ],
       "id" : "daytona",
       "mentions" : 32,
-      "previousSentiment" : 0.06979414231749245,
+      "previousSentiment" : 0.0637448796902145,
       "scoredMentions" : 19,
-      "sentiment" : 0.06374487969021451,
+      "sentiment" : 0.115190966119823,
       "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/hey-wait-theres-my-watch"
+        "source" : "Watches by SJX",
+        "title" : "Striking Improvement: Armin Strom's Minute Repeater Resonance 12:59",
+        "url" : "https:\/\/watchesbysjx.com\/2026\/10\/armin-strom-minute-repeater-resonance-1259-first-edition.html"
       }
     },
     {
@@ -701,7 +715,7 @@
       ],
       "id" : "doxa",
       "mentions" : 12,
-      "previousSentiment" : 0.255791987349124,
+      "previousSentiment" : 0.3500050223555246,
       "scoredMentions" : 11,
       "sentiment" : 0.35000502235552466
     },
@@ -734,7 +748,7 @@
       ],
       "id" : "el-primero",
       "mentions" : 8,
-      "previousSentiment" : 0.16430924982158462,
+      "previousSentiment" : 0.03883995406546936,
       "scoredMentions" : 6,
       "sentiment" : 0.03883995406546936
     },
@@ -749,8 +763,12 @@
           "source" : "r\/Tudor"
         },
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 1,
@@ -759,22 +777,13 @@
         {
           "count" : 1,
           "source" : "Monochrome"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/ChineseWatches"
         }
       ],
       "id" : "explorer",
-      "mentions" : 34,
-      "previousSentiment" : 0.17834542798772451,
+      "mentions" : 37,
+      "previousSentiment" : 0.04450830804363567,
       "scoredMentions" : 22,
-      "sentiment" : 0.044508308043635675,
-      "topArticle" : {
-        "source" : "Monochrome",
-        "title" : "First Look – The New Captain Cook Discover Collection, a Sleek Take on Rado's Icon",
-        "url" : "https:\/\/monochrome-watches.com\/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price\/"
-      }
+      "sentiment" : 0.04311207731603218
     },
     {
       "contributors" : [
@@ -801,29 +810,25 @@
       ],
       "id" : "f-p-journe",
       "mentions" : 11,
-      "previousSentiment" : 0.243039070252063,
+      "previousSentiment" : 0.26400550664053285,
       "scoredMentions" : 8,
-      "sentiment" : 0.2640055066405329,
-      "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/watch-spotting-at-the-hodinkee-happy-hour-november-2026"
-      }
+      "sentiment" : 0.2827212442574091
     },
     {
       "contributors" : [
         {
-          "count" : 2,
-          "source" : "Time and Tide"
+          "count" : 3,
+          "source" : "r\/MicrobrandWatches"
         },
         {
           "count" : 2,
-          "source" : "r\/MicrobrandWatches"
+          "source" : "Time and Tide"
         }
       ],
       "id" : "farer",
-      "mentions" : 4,
-      "scoredMentions" : 2
+      "mentions" : 5,
+      "scoredMentions" : 3,
+      "sentiment" : 0.427206734644125
     },
     {
       "contributors" : [
@@ -840,24 +845,24 @@
           "source" : "aBlogtoWatch"
         },
         {
+          "count" : 2,
+          "source" : "r\/MicrobrandWatches"
+        },
+        {
           "count" : 1,
           "source" : "Monochrome"
         },
         {
           "count" : 1,
           "source" : "WatchForum.com"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/MicrobrandWatches"
         }
       ],
       "id" : "formex",
       "label" : "Formex",
-      "mentions" : 10,
+      "mentions" : 11,
       "previousSentiment" : 0.22667753789307818,
-      "scoredMentions" : 7,
-      "sentiment" : 0.22667753789307815
+      "scoredMentions" : 8,
+      "sentiment" : 0.2851871642633341
     },
     {
       "contributors" : [
@@ -896,11 +901,11 @@
     {
       "contributors" : [
         {
-          "count" : 61,
+          "count" : 70,
           "source" : "r\/gshock"
         },
         {
-          "count" : 11,
+          "count" : 13,
           "source" : "r\/casio"
         },
         {
@@ -912,22 +917,26 @@
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 2,
-          "source" : "Time and Tide"
+          "count" : 3,
+          "source" : "r\/Watches"
         },
         {
           "count" : 2,
-          "source" : "WatchUSeek"
+          "source" : "Time and Tide"
         }
       ],
       "id" : "g-shock",
-      "mentions" : 93,
-      "previousSentiment" : 0.3657273022574419,
-      "scoredMentions" : 48,
-      "sentiment" : 0.4057745161246469
+      "mentions" : 105,
+      "previousSentiment" : 0.4057745161246468,
+      "scoredMentions" : 52,
+      "sentiment" : 0.3805748641794332
     },
     {
       "contributors" : [
+        {
+          "count" : 2,
+          "source" : "Omega Forums"
+        },
         {
           "count" : 2,
           "source" : "Watches by SJX"
@@ -938,7 +947,7 @@
         },
         {
           "count" : 1,
-          "source" : "Omega Forums"
+          "source" : "Hodinkee"
         },
         {
           "count" : 1,
@@ -950,8 +959,14 @@
         }
       ],
       "id" : "girard-perregaux",
-      "mentions" : 6,
-      "scoredMentions" : 2
+      "mentions" : 8,
+      "scoredMentions" : 4,
+      "sentiment" : 0.20387576046399758,
+      "topArticle" : {
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Lanco Barracuda, A Girard Perregaux Laureato, A Zenith Automatic, And A Longines Prototype",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-lanco-barracuda-a-girard-perregaux-laureato-a-zenith-automatic-and-a-longines-prototype"
+      }
     },
     {
       "contributors" : [
@@ -969,11 +984,15 @@
         },
         {
           "count" : 1,
+          "source" : "WatchUSeek"
+        },
+        {
+          "count" : 1,
           "source" : "r\/rolex"
         }
       ],
       "id" : "glashutte-original",
-      "mentions" : 7,
+      "mentions" : 8,
       "previousSentiment" : 0.3063216101812819,
       "scoredMentions" : 6,
       "sentiment" : 0.30632161018128184
@@ -1003,7 +1022,7 @@
       ],
       "id" : "gmt-master",
       "mentions" : 7,
-      "previousSentiment" : -0.19494329944908617,
+      "previousSentiment" : -0.17828155942807591,
       "scoredMentions" : 6,
       "sentiment" : -0.17828155942807597
     },
@@ -1018,12 +1037,12 @@
           "source" : "r\/gshock"
         },
         {
-          "count" : 3,
-          "source" : "Time and Tide"
+          "count" : 4,
+          "source" : "WatchUSeek"
         },
         {
           "count" : 3,
-          "source" : "WatchUSeek"
+          "source" : "Time and Tide"
         },
         {
           "count" : 3,
@@ -1035,15 +1054,10 @@
         }
       ],
       "id" : "grand-seiko",
-      "mentions" : 37,
-      "previousSentiment" : 0.4848408761086695,
-      "scoredMentions" : 28,
-      "sentiment" : 0.3949560687663132,
-      "topArticle" : {
-        "source" : "Fratello",
-        "title" : "Hands-On: The Grand Seiko Spring Drive U.F.A. \"Lake Suwa\" SLGB013 And SLGB015",
-        "url" : "https:\/\/www.fratellowatches.com\/grand-seiko-slgb013-and-slgb015-lake-suwa-u-f-a-watches\/"
-      }
+      "mentions" : 41,
+      "previousSentiment" : 0.39495606876631323,
+      "scoredMentions" : 30,
+      "sentiment" : 0.3629311989991707
     },
     {
       "contributors" : [
@@ -1070,14 +1084,9 @@
       ],
       "id" : "h-moser",
       "mentions" : 8,
-      "previousSentiment" : -0.025967580005526587,
+      "previousSentiment" : 0.057812997465953156,
       "scoredMentions" : 7,
-      "sentiment" : 0.057812997465953156,
-      "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/watch-spotting-at-the-hodinkee-happy-hour-november-2026"
-      }
+      "sentiment" : 0.057812997465953156
     },
     {
       "contributors" : [
@@ -1087,11 +1096,11 @@
         },
         {
           "count" : 5,
-          "source" : "r\/affordablewatches"
+          "source" : "WatchUSeek"
         },
         {
-          "count" : 4,
-          "source" : "WatchUSeek"
+          "count" : 5,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 4,
@@ -1107,8 +1116,8 @@
         }
       ],
       "id" : "hamilton",
-      "mentions" : 36,
-      "previousSentiment" : 0.2020948989108713,
+      "mentions" : 37,
+      "previousSentiment" : 0.23154920103651686,
       "scoredMentions" : 26,
       "sentiment" : 0.23154920103651688,
       "topArticle" : {
@@ -1147,7 +1156,7 @@
       "id" : "hanhart",
       "label" : "Hanhart",
       "mentions" : 9,
-      "previousSentiment" : 0.6072217706190156,
+      "previousSentiment" : 0.5710940492916389,
       "scoredMentions" : 8,
       "sentiment" : 0.5710940492916388,
       "topArticle" : {
@@ -1191,28 +1200,28 @@
         },
         {
           "count" : 1,
-          "source" : "Monochrome"
+          "source" : "Hodinkee"
         },
         {
           "count" : 1,
-          "source" : "r\/Tudor"
+          "source" : "Monochrome"
         }
       ],
       "id" : "hublot",
-      "mentions" : 21,
+      "mentions" : 22,
       "previousSentiment" : 0.12264831917656253,
-      "scoredMentions" : 17,
-      "sentiment" : 0.12264831917656256,
+      "scoredMentions" : 18,
+      "sentiment" : 0.14035892671977893,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "Zenith Sets Sights on Higher Ground with Layoffs",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/10\/zenith-restructuring.html"
+        "source" : "Hodinkee",
+        "title" : "Photo Report: Volume 17, A Night Out In New York",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/vol-17-magazine-hublot"
       }
     },
     {
       "contributors" : [
         {
-          "count" : 4,
+          "count" : 5,
           "source" : "r\/affordablewatches"
         },
         {
@@ -1222,24 +1231,32 @@
         {
           "count" : 2,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/Seiko"
         }
       ],
       "id" : "islander",
       "label" : "Islander",
-      "mentions" : 9,
+      "mentions" : 11,
       "previousSentiment" : 0.6271766130167192,
-      "scoredMentions" : 7,
-      "sentiment" : 0.6271766130167193
+      "scoredMentions" : 8,
+      "sentiment" : 0.5636479827266885
     },
     {
       "contributors" : [
+        {
+          "count" : 3,
+          "source" : "Omega Forums"
+        },
         {
           "count" : 3,
           "source" : "r\/Breitling"
         },
         {
           "count" : 2,
-          "source" : "Omega Forums"
+          "source" : "Hodinkee"
         },
         {
           "count" : 2,
@@ -1252,17 +1269,18 @@
         {
           "count" : 2,
           "source" : "r\/vintagewatches"
-        },
-        {
-          "count" : 1,
-          "source" : "Fratello"
         }
       ],
       "id" : "iwc",
-      "mentions" : 21,
-      "previousSentiment" : 0.22868215393793906,
-      "scoredMentions" : 15,
-      "sentiment" : 0.22297667700874307
+      "mentions" : 23,
+      "previousSentiment" : 0.22297667700874307,
+      "scoredMentions" : 17,
+      "sentiment" : 0.26860902700886563,
+      "topArticle" : {
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Lanco Barracuda, A Girard Perregaux Laureato, A Zenith Automatic, And A Longines Prototype",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-lanco-barracuda-a-girard-perregaux-laureato-a-zenith-automatic-and-a-longines-prototype"
+      }
     },
     {
       "contributors" : [
@@ -1271,7 +1289,7 @@
           "source" : "Time and Tide"
         },
         {
-          "count" : 4,
+          "count" : 5,
           "source" : "r\/Watches"
         },
         {
@@ -1292,15 +1310,44 @@
         }
       ],
       "id" : "jaeger-lecoultre",
-      "mentions" : 24,
-      "previousSentiment" : 0.2820100655383804,
+      "mentions" : 25,
+      "previousSentiment" : 0.3201310082088444,
       "scoredMentions" : 17,
       "sentiment" : 0.3201310082088444
     },
     {
       "contributors" : [
         {
-          "count" : 44,
+          "count" : 2,
+          "source" : "r\/Watches"
+        },
+        {
+          "count" : 1,
+          "source" : "The Watch Forum"
+        },
+        {
+          "count" : 1,
+          "source" : "WatchUSeek"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/MicrobrandWatches"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/affordablewatches"
+        }
+      ],
+      "id" : "laco",
+      "label" : "Laco",
+      "mentions" : 6,
+      "scoredMentions" : 4,
+      "sentiment" : 0.21162705112844704
+    },
+    {
+      "contributors" : [
+        {
+          "count" : 50,
           "source" : "r\/Longines"
         },
         {
@@ -1313,11 +1360,11 @@
         },
         {
           "count" : 5,
-          "source" : "r\/affordablewatches"
+          "source" : "Omega Forums"
         },
         {
-          "count" : 4,
-          "source" : "Omega Forums"
+          "count" : 5,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 4,
@@ -1325,20 +1372,29 @@
         }
       ],
       "id" : "longines",
-      "mentions" : 86,
-      "previousSentiment" : 0.1768380465254338,
-      "scoredMentions" : 46,
-      "sentiment" : 0.18345821322717332
+      "mentions" : 96,
+      "previousSentiment" : 0.18345821322717334,
+      "scoredMentions" : 52,
+      "sentiment" : 0.19707742761324448,
+      "topArticle" : {
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Lanco Barracuda, A Girard Perregaux Laureato, A Zenith Automatic, And A Longines Prototype",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-lanco-barracuda-a-girard-perregaux-laureato-a-zenith-automatic-and-a-longines-prototype"
+      }
     },
     {
       "contributors" : [
         {
           "count" : 1,
           "source" : "Worn & Wound"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/tissot"
         }
       ],
       "id" : "lorier",
-      "mentions" : 1,
+      "mentions" : 2,
       "scoredMentions" : 1
     },
     {
@@ -1382,15 +1438,15 @@
       "scoredMentions" : 9,
       "sentiment" : 0.19138381273382232,
       "topArticle" : {
-        "source" : "Monochrome",
-        "title" : "Introducing – The Raúl Pagès RP2 The Hour Glass Edition, A Subtle Play of Light and Texture",
-        "url" : "https:\/\/monochrome-watches.com\/raul-pages-rp2-the-hour-glass-edition-independent-watchmaking-introducing-price\/"
+        "source" : "Watches by SJX",
+        "title" : "Zenith Sets Sights on Higher Ground with Layoffs",
+        "url" : "https:\/\/watchesbysjx.com\/2026\/10\/zenith-restructuring.html"
       }
     },
     {
       "contributors" : [
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "r\/Watches"
         },
         {
@@ -1416,10 +1472,10 @@
       ],
       "id" : "mido",
       "label" : "Mido",
-      "mentions" : 17,
-      "previousSentiment" : 0.2384739232625813,
-      "scoredMentions" : 9,
-      "sentiment" : 0.24999581642068092
+      "mentions" : 18,
+      "previousSentiment" : 0.2499958164206809,
+      "scoredMentions" : 10,
+      "sentiment" : 0.20151561338111756
     },
     {
       "contributors" : [
@@ -1497,16 +1553,16 @@
         },
         {
           "count" : 1,
-          "source" : "r\/affordablewatches"
+          "source" : "r\/WatchesCirclejerk"
         },
         {
           "count" : 1,
-          "source" : "r\/rolex"
+          "source" : "r\/affordablewatches"
         }
       ],
       "id" : "moonswatch",
-      "mentions" : 7,
-      "previousSentiment" : 0.44679916262080255,
+      "mentions" : 8,
+      "previousSentiment" : 0.21317437196560193,
       "scoredMentions" : 4,
       "sentiment" : 0.21317437196560202,
       "topArticle" : {
@@ -1518,8 +1574,16 @@
     {
       "contributors" : [
         {
-          "count" : 2,
+          "count" : 3,
           "source" : "Omega Forums"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/vintagewatches"
+        },
+        {
+          "count" : 2,
+          "source" : "Worn & Wound"
         },
         {
           "count" : 2,
@@ -1527,27 +1591,24 @@
         },
         {
           "count" : 2,
-          "source" : "r\/affordablewatches"
+          "source" : "r\/Watches"
         },
         {
           "count" : 2,
-          "source" : "r\/vintagewatches"
-        },
-        {
-          "count" : 1,
-          "source" : "Hodinkee"
-        },
-        {
-          "count" : 1,
-          "source" : "The Watch Forum"
+          "source" : "r\/affordablewatches"
         }
       ],
       "id" : "movado",
       "label" : "Movado",
-      "mentions" : 13,
+      "mentions" : 18,
       "previousSentiment" : 0.15659446781026196,
-      "scoredMentions" : 8,
-      "sentiment" : 0.15659446781026196
+      "scoredMentions" : 12,
+      "sentiment" : 0.2700625887892519,
+      "topArticle" : {
+        "source" : "Worn & Wound",
+        "title" : "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
+        "url" : "https:\/\/wornandwound.com\/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more\/"
+      }
     },
     {
       "contributors" : [
@@ -1561,12 +1622,16 @@
         },
         {
           "count" : 1,
+          "source" : "r\/ChineseWatches"
+        },
+        {
+          "count" : 1,
           "source" : "r\/Watches"
         }
       ],
       "id" : "nautilus",
-      "mentions" : 3,
-      "scoredMentions" : 1
+      "mentions" : 4,
+      "scoredMentions" : 2
     },
     {
       "contributors" : [
@@ -1589,9 +1654,9 @@
       ],
       "id" : "navitimer",
       "mentions" : 13,
-      "previousSentiment" : 0.3127707204653415,
+      "previousSentiment" : 0.4213387481398878,
       "scoredMentions" : 6,
-      "sentiment" : 0.42133874813988803
+      "sentiment" : 0.4333607848737699
     },
     {
       "contributors" : [
@@ -1666,23 +1731,27 @@
       "id" : "norqain",
       "label" : "Norqain",
       "mentions" : 4,
-      "previousSentiment" : 0.23853587881972382,
+      "previousSentiment" : 0.17172558881031957,
       "scoredMentions" : 3,
       "sentiment" : 0.1717255888103196
     },
     {
       "contributors" : [
         {
-          "count" : 64,
+          "count" : 71,
           "source" : "Omega Forums"
         },
         {
-          "count" : 20,
+          "count" : 27,
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 8,
+          "count" : 11,
           "source" : "WatchUSeek"
+        },
+        {
+          "count" : 8,
+          "source" : "r\/Longines"
         },
         {
           "count" : 8,
@@ -1691,36 +1760,36 @@
         {
           "count" : 8,
           "source" : "r\/rolex"
-        },
-        {
-          "count" : 6,
-          "source" : "r\/Tudor"
         }
       ],
       "id" : "omega",
-      "mentions" : 152,
-      "previousSentiment" : 0.22305870215262838,
-      "scoredMentions" : 98,
-      "sentiment" : 0.20607040670143287,
+      "mentions" : 176,
+      "previousSentiment" : 0.20607040670143287,
+      "scoredMentions" : 110,
+      "sentiment" : 0.21792998166779393,
       "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Introducing: Swatch Offers Winter Whimsy With The MoonSwatch Mission to Earthphase Silver Snowflake",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/swatch-offers-winter-whimsy-with-the-moonswatch-mission-to-earthphase-silver-snowflake"
+        "source" : "Fratello",
+        "title" : "Sunday Morning Showdown: Panerai Submersible Marina Militare Destro PAM01757 Vs. Omega Seamaster Ploprof 1200M Summer Blue",
+        "url" : "https:\/\/www.fratellowatches.com\/panerai-submersible-marina-militare-destro-pam01757-vs-omega-seamaster-ploprof-1200m-summer-blue\/"
       }
     },
     {
       "contributors" : [
         {
-          "count" : 6,
+          "count" : 8,
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "r\/JapaneseWatches"
         },
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 2,
+          "source" : "Fratello"
         },
         {
           "count" : 2,
@@ -1728,23 +1797,24 @@
         },
         {
           "count" : 1,
-          "source" : "Fratello"
-        },
-        {
-          "count" : 1,
           "source" : "WatchForum.com"
         }
       ],
       "id" : "orient",
-      "mentions" : 18,
-      "previousSentiment" : 0.08931584282921887,
-      "scoredMentions" : 10,
-      "sentiment" : 0.2491218805923871
+      "mentions" : 24,
+      "previousSentiment" : 0.24912188059238707,
+      "scoredMentions" : 15,
+      "sentiment" : 0.276407198694162,
+      "topArticle" : {
+        "source" : "Fratello",
+        "title" : "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding",
+        "url" : "https:\/\/www.fratellowatches.com\/scattered-clouds-introducing-the-orient-star-m45-f8-mechanical-moon-phase-hand-winding\/"
+      }
     },
     {
       "contributors" : [
         {
-          "count" : 3,
+          "count" : 5,
           "source" : "r\/Watches"
         },
         {
@@ -1761,20 +1831,28 @@
         },
         {
           "count" : 1,
+          "source" : "WatchUSeek"
+        },
+        {
+          "count" : 1,
           "source" : "r\/MicrobrandWatches"
         }
       ],
       "id" : "oris",
-      "mentions" : 8,
+      "mentions" : 11,
       "previousSentiment" : 0.38175383674039054,
-      "scoredMentions" : 8,
-      "sentiment" : 0.3817538367403904
+      "scoredMentions" : 10,
+      "sentiment" : 0.3483981127771548
     },
     {
       "contributors" : [
         {
           "count" : 4,
           "source" : "aBlogtoWatch"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 2,
@@ -1785,27 +1863,23 @@
           "source" : "r\/Breitling"
         },
         {
+          "count" : 2,
+          "source" : "r\/Watches"
+        },
+        {
           "count" : 1,
           "source" : "Fratello"
-        },
-        {
-          "count" : 1,
-          "source" : "Monochrome"
-        },
-        {
-          "count" : 1,
-          "source" : "The Watch Forum"
         }
       ],
       "id" : "panerai",
-      "mentions" : 15,
-      "previousSentiment" : 0.11060836739052422,
-      "scoredMentions" : 12,
-      "sentiment" : 0.1410529085502649,
+      "mentions" : 21,
+      "previousSentiment" : 0.14105290855026492,
+      "scoredMentions" : 16,
+      "sentiment" : 0.16823543403630611,
       "topArticle" : {
-        "source" : "Fratello",
-        "title" : "Sunday Morning Showdown: Panerai Submersible Marina Militare Destro PAM01757 Vs. Omega Seamaster Ploprof 1200M Summer Blue",
-        "url" : "https:\/\/www.fratellowatches.com\/panerai-submersible-marina-militare-destro-pam01757-vs-omega-seamaster-ploprof-1200m-summer-blue\/"
+        "source" : "Hodinkee",
+        "title" : "Photo Report: Volume 17, A Night Out In New York",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/vol-17-magazine-hublot"
       }
     },
     {
@@ -1813,6 +1887,10 @@
         {
           "count" : 8,
           "source" : "Watches by SJX"
+        },
+        {
+          "count" : 3,
+          "source" : "Hodinkee"
         },
         {
           "count" : 3,
@@ -1824,10 +1902,6 @@
         },
         {
           "count" : 2,
-          "source" : "Hodinkee"
-        },
-        {
-          "count" : 2,
           "source" : "Omega Forums"
         },
         {
@@ -1836,14 +1910,14 @@
         }
       ],
       "id" : "patek-philippe",
-      "mentions" : 25,
-      "previousSentiment" : 0.22142245360550333,
-      "scoredMentions" : 14,
-      "sentiment" : 0.21901109095895657,
+      "mentions" : 28,
+      "previousSentiment" : 0.21901109095895657,
+      "scoredMentions" : 18,
+      "sentiment" : 0.28230937814986734,
       "topArticle" : {
-        "source" : "Monochrome",
-        "title" : "Industry News – The Patek Philippe Museum Celebrates its 25th Anniversary",
-        "url" : "https:\/\/monochrome-watches.com\/the-patek-philippe-museum-celebrates-its-25th-anniversary\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Lanco Barracuda, A Girard Perregaux Laureato, A Zenith Automatic, And A Longines Prototype",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-lanco-barracuda-a-girard-perregaux-laureato-a-zenith-automatic-and-a-longines-prototype"
       }
     },
     {
@@ -1875,15 +1949,19 @@
       ],
       "id" : "pelagos",
       "mentions" : 22,
-      "previousSentiment" : 0.15591466653219288,
+      "previousSentiment" : 0.18293074285967476,
       "scoredMentions" : 9,
-      "sentiment" : 0.18293074285967478
+      "sentiment" : 0.11556136866410566
     },
     {
       "contributors" : [
         {
           "count" : 2,
           "source" : "Watches by SJX"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 1,
@@ -1899,20 +1977,25 @@
         },
         {
           "count" : 1,
-          "source" : "r\/vintagewatches"
+          "source" : "r\/Watches"
         }
       ],
       "id" : "piaget",
       "label" : "Piaget",
-      "mentions" : 6,
-      "scoredMentions" : 6,
-      "sentiment" : 0.2010088678542524
+      "mentions" : 8,
+      "previousSentiment" : 0.2010088678542524,
+      "scoredMentions" : 8,
+      "sentiment" : 0.2972448640272021
     },
     {
       "contributors" : [
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "r\/Seiko"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/Watches"
         },
         {
           "count" : 2,
@@ -1929,20 +2012,20 @@
         {
           "count" : 1,
           "source" : "Time and Tide"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/Tudor"
         }
       ],
       "id" : "prospex",
-      "mentions" : 10,
-      "previousSentiment" : 0.46337447884337324,
-      "scoredMentions" : 7,
-      "sentiment" : 0.39829502453628385
+      "mentions" : 14,
+      "previousSentiment" : 0.39829502453628385,
+      "scoredMentions" : 11,
+      "sentiment" : 0.2742340776654468
     },
     {
       "contributors" : [
+        {
+          "count" : 2,
+          "source" : "r\/vintagewatches"
+        },
         {
           "count" : 1,
           "source" : "Monochrome"
@@ -1957,27 +2040,18 @@
         },
         {
           "count" : 1,
+          "source" : "WatchForum.com"
+        },
+        {
+          "count" : 1,
           "source" : "r\/Watches"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/affordablewatches"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/vintagewatches"
         }
       ],
       "id" : "rado",
-      "mentions" : 6,
-      "previousSentiment" : 0.25394815558567646,
-      "scoredMentions" : 4,
-      "sentiment" : 0.2578702651336789,
-      "topArticle" : {
-        "source" : "Monochrome",
-        "title" : "First Look – The New Captain Cook Discover Collection, a Sleek Take on Rado's Icon",
-        "url" : "https:\/\/monochrome-watches.com\/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price\/"
-      }
+      "mentions" : 8,
+      "previousSentiment" : 0.25787026513367894,
+      "scoredMentions" : 5,
+      "sentiment" : 0.19310471418499944
     },
     {
       "contributors" : [
@@ -2034,6 +2108,7 @@
       ],
       "id" : "reverso",
       "mentions" : 5,
+      "previousSentiment" : 0.48825003325939165,
       "scoredMentions" : 4,
       "sentiment" : 0.4882500332593917
     },
@@ -2055,39 +2130,39 @@
     {
       "contributors" : [
         {
-          "count" : 124,
+          "count" : 129,
           "source" : "r\/rolex"
         },
         {
-          "count" : 28,
+          "count" : 37,
           "source" : "r\/Tudor"
         },
         {
-          "count" : 16,
+          "count" : 17,
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 10,
-          "source" : "r\/Watches"
-        },
-        {
-          "count" : 10,
+          "count" : 12,
           "source" : "r\/WatchesCirclejerk"
         },
         {
+          "count" : 11,
+          "source" : "r\/Watches"
+        },
+        {
           "count" : 9,
-          "source" : "Watches by SJX"
+          "source" : "WatchUSeek"
         }
       ],
       "id" : "rolex",
-      "mentions" : 248,
-      "previousSentiment" : 0.06575975865645815,
-      "scoredMentions" : 155,
-      "sentiment" : 0.07330986475977504,
+      "mentions" : 273,
+      "previousSentiment" : 0.07330986475977502,
+      "scoredMentions" : 174,
+      "sentiment" : 0.0882955006807545,
       "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Just Because: How My Vintage Rolex Daytona Ended Up On 'The Bear'",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/hey-wait-theres-my-watch"
+        "source" : "Watches by SJX",
+        "title" : "Striking Improvement: Armin Strom's Minute Repeater Resonance 12:59",
+        "url" : "https:\/\/watchesbysjx.com\/2026\/10\/armin-strom-minute-repeater-resonance-1259-first-edition.html"
       }
     },
     {
@@ -2115,24 +2190,27 @@
       ],
       "id" : "royal-oak",
       "mentions" : 10,
-      "previousSentiment" : 0.08968641581634676,
+      "previousSentiment" : 0.26444170721108085,
       "scoredMentions" : 4,
-      "sentiment" : 0.26444170721108085,
-      "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/watch-spotting-at-the-hodinkee-happy-hour-november-2026"
-      }
+      "sentiment" : 0.26444170721108085
     },
     {
       "contributors" : [
         {
-          "count" : 18,
+          "count" : 19,
           "source" : "r\/ChineseWatches"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/Tudor"
         },
         {
           "count" : 2,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 1,
@@ -2141,23 +2219,19 @@
         {
           "count" : 1,
           "source" : "r\/Seiko"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/affordablewatches"
         }
       ],
       "id" : "san-martin",
       "label" : "San Martin",
-      "mentions" : 23,
-      "previousSentiment" : 0.07183246726877981,
-      "scoredMentions" : 14,
-      "sentiment" : 0.11926474206152234
+      "mentions" : 28,
+      "previousSentiment" : 0.11926474206152235,
+      "scoredMentions" : 19,
+      "sentiment" : -0.009219679006218595
     },
     {
       "contributors" : [
         {
-          "count" : 5,
+          "count" : 6,
           "source" : "r\/Watches"
         },
         {
@@ -2182,20 +2256,24 @@
         }
       ],
       "id" : "santos",
-      "mentions" : 12,
-      "previousSentiment" : 0.3167396145473634,
-      "scoredMentions" : 8,
-      "sentiment" : 0.2161846627289429
+      "mentions" : 13,
+      "previousSentiment" : 0.2161846627289429,
+      "scoredMentions" : 9,
+      "sentiment" : 0.24523406234520173
     },
     {
       "contributors" : [
         {
-          "count" : 17,
+          "count" : 18,
           "source" : "Omega Forums"
         },
         {
-          "count" : 6,
+          "count" : 7,
           "source" : "r\/vintagewatches"
+        },
+        {
+          "count" : 4,
+          "source" : "r\/Longines"
         },
         {
           "count" : 3,
@@ -2207,18 +2285,14 @@
         },
         {
           "count" : 2,
-          "source" : "r\/Longines"
-        },
-        {
-          "count" : 2,
           "source" : "r\/Watches"
         }
       ],
       "id" : "seamaster",
-      "mentions" : 42,
-      "previousSentiment" : 0.19429161599358627,
-      "scoredMentions" : 25,
-      "sentiment" : 0.20764069953455772,
+      "mentions" : 46,
+      "previousSentiment" : 0.20764069953455774,
+      "scoredMentions" : 28,
+      "sentiment" : 0.21769918250225342,
       "topArticle" : {
         "source" : "Fratello",
         "title" : "Sunday Morning Showdown: Panerai Submersible Marina Militare Destro PAM01757 Vs. Omega Seamaster Ploprof 1200M Summer Blue",
@@ -2228,35 +2302,35 @@
     {
       "contributors" : [
         {
-          "count" : 61,
-          "source" : "r\/JapaneseWatches"
-        },
-        {
-          "count" : 61,
+          "count" : 82,
           "source" : "r\/Seiko"
         },
         {
-          "count" : 23,
+          "count" : 64,
+          "source" : "r\/JapaneseWatches"
+        },
+        {
+          "count" : 31,
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 18,
+          "count" : 22,
+          "source" : "r\/Watches"
+        },
+        {
+          "count" : 20,
           "source" : "r\/vintagewatches"
         },
         {
           "count" : 13,
-          "source" : "r\/Watches"
-        },
-        {
-          "count" : 10,
           "source" : "WatchUSeek"
         }
       ],
       "id" : "seiko",
-      "mentions" : 245,
-      "previousSentiment" : 0.34789074486166305,
-      "scoredMentions" : 161,
-      "sentiment" : 0.33941816052309076
+      "mentions" : 298,
+      "previousSentiment" : 0.33941816052309076,
+      "scoredMentions" : 197,
+      "sentiment" : 0.32147848518426325
     },
     {
       "contributors" : [
@@ -2265,12 +2339,16 @@
           "source" : "r\/JapaneseWatches"
         },
         {
-          "count" : 5,
+          "count" : 6,
           "source" : "r\/Seiko"
         },
         {
           "count" : 4,
           "source" : "r\/vintagewatches"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 2,
@@ -2279,17 +2357,13 @@
         {
           "count" : 1,
           "source" : "Worn & Wound"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/Watches"
         }
       ],
       "id" : "seiko-5",
-      "mentions" : 23,
-      "previousSentiment" : 0.425998105429512,
-      "scoredMentions" : 18,
-      "sentiment" : 0.4018701706975906
+      "mentions" : 27,
+      "previousSentiment" : 0.4018701706975906,
+      "scoredMentions" : 21,
+      "sentiment" : 0.38256102399543995
     },
     {
       "contributors" : [
@@ -2341,8 +2415,12 @@
     {
       "contributors" : [
         {
-          "count" : 17,
+          "count" : 19,
           "source" : "Omega Forums"
+        },
+        {
+          "count" : 5,
+          "source" : "WatchUSeek"
         },
         {
           "count" : 4,
@@ -2354,10 +2432,6 @@
         },
         {
           "count" : 3,
-          "source" : "WatchUSeek"
-        },
-        {
-          "count" : 3,
           "source" : "r\/Watches"
         },
         {
@@ -2366,10 +2440,10 @@
         }
       ],
       "id" : "speedmaster",
-      "mentions" : 36,
-      "previousSentiment" : 0.13371585087124255,
-      "scoredMentions" : 19,
-      "sentiment" : 0.10382626866849236,
+      "mentions" : 40,
+      "previousSentiment" : 0.10382626866849236,
+      "scoredMentions" : 20,
+      "sentiment" : 0.11647248848738145,
       "topArticle" : {
         "source" : "Hodinkee",
         "title" : "Introducing: Swatch Offers Winter Whimsy With The MoonSwatch Mission to Earthphase Silver Snowflake",
@@ -2387,12 +2461,12 @@
           "source" : "r\/Watches"
         },
         {
-          "count" : 2,
-          "source" : "WatchForum.com"
+          "count" : 3,
+          "source" : "r\/Tudor"
         },
         {
           "count" : 2,
-          "source" : "r\/Tudor"
+          "source" : "WatchForum.com"
         },
         {
           "count" : 2,
@@ -2404,10 +2478,10 @@
         }
       ],
       "id" : "submariner",
-      "mentions" : 39,
-      "previousSentiment" : 0.177125591236293,
-      "scoredMentions" : 20,
-      "sentiment" : 0.1264997102367272
+      "mentions" : 40,
+      "previousSentiment" : 0.12649971023672718,
+      "scoredMentions" : 22,
+      "sentiment" : 0.14357220098592594
     },
     {
       "contributors" : [
@@ -2429,18 +2503,18 @@
         },
         {
           "count" : 1,
-          "source" : "Revolution"
+          "source" : "Omega Forums"
         },
         {
           "count" : 1,
-          "source" : "The Watch Forum"
+          "source" : "Revolution"
         }
       ],
       "id" : "tag-heuer",
-      "mentions" : 23,
-      "previousSentiment" : 0.20493660612897938,
-      "scoredMentions" : 19,
-      "sentiment" : 0.16432341247883273,
+      "mentions" : 25,
+      "previousSentiment" : 0.1643234124788327,
+      "scoredMentions" : 21,
+      "sentiment" : 0.1449415481736971,
       "topArticle" : {
         "source" : "Watches by SJX",
         "title" : "Zenith Sets Sights on Higher Ground with Layoffs",
@@ -2462,37 +2536,37 @@
           "source" : "r\/JapaneseWatches"
         },
         {
+          "count" : 2,
+          "source" : "r\/MicrobrandWatches"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/affordablewatches"
+        },
+        {
           "count" : 1,
           "source" : "Omega Forums"
-        },
-        {
-          "count" : 1,
-          "source" : "The Watch Forum"
-        },
-        {
-          "count" : 1,
-          "source" : "Watches by SJX"
         }
       ],
       "id" : "tank",
-      "mentions" : 23,
+      "mentions" : 25,
       "previousSentiment" : 0.34905570723458246,
-      "scoredMentions" : 17,
-      "sentiment" : 0.3490557072345825
+      "scoredMentions" : 18,
+      "sentiment" : 0.3511250575167437
     },
     {
       "contributors" : [
         {
-          "count" : 12,
+          "count" : 17,
           "source" : "r\/affordablewatches"
+        },
+        {
+          "count" : 5,
+          "source" : "r\/Watches"
         },
         {
           "count" : 4,
           "source" : "r\/casio"
-        },
-        {
-          "count" : 3,
-          "source" : "r\/Watches"
         },
         {
           "count" : 2,
@@ -2508,23 +2582,23 @@
         }
       ],
       "id" : "timex",
-      "mentions" : 32,
-      "previousSentiment" : 0.08115919569285676,
-      "scoredMentions" : 23,
-      "sentiment" : 0.08112477826581371
+      "mentions" : 40,
+      "previousSentiment" : 0.08112477826581373,
+      "scoredMentions" : 29,
+      "sentiment" : 0.03268472841121253
     },
     {
       "contributors" : [
         {
-          "count" : 50,
+          "count" : 56,
           "source" : "r\/tissot"
         },
         {
-          "count" : 10,
+          "count" : 11,
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 5,
+          "count" : 6,
           "source" : "r\/Watches"
         },
         {
@@ -2541,23 +2615,23 @@
         }
       ],
       "id" : "tissot",
-      "mentions" : 83,
-      "previousSentiment" : 0.18753359944357537,
-      "scoredMentions" : 48,
-      "sentiment" : 0.23605026500123402
+      "mentions" : 93,
+      "previousSentiment" : 0.23605026500123394,
+      "scoredMentions" : 54,
+      "sentiment" : 0.24234381748671055
     },
     {
       "contributors" : [
         {
-          "count" : 82,
+          "count" : 86,
           "source" : "r\/Tudor"
         },
         {
-          "count" : 12,
+          "count" : 14,
           "source" : "r\/Longines"
         },
         {
-          "count" : 9,
+          "count" : 11,
           "source" : "r\/Watches"
         },
         {
@@ -2574,20 +2648,15 @@
         }
       ],
       "id" : "tudor",
-      "mentions" : 137,
-      "previousSentiment" : 0.1597247624829262,
-      "scoredMentions" : 66,
-      "sentiment" : 0.18706184119959784,
-      "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "Photo Report: Watch Spotting At The Hodinkee Happy Hour [November 2026]",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/watch-spotting-at-the-hodinkee-happy-hour-november-2026"
-      }
+      "mentions" : 147,
+      "previousSentiment" : 0.18706184119959784,
+      "scoredMentions" : 74,
+      "sentiment" : 0.22189109785916233
     },
     {
       "contributors" : [
         {
-          "count" : 3,
+          "count" : 6,
           "source" : "r\/Seiko"
         },
         {
@@ -2600,21 +2669,29 @@
         },
         {
           "count" : 1,
-          "source" : "r\/Tudor"
+          "source" : "WatchUSeek"
         },
         {
           "count" : 1,
-          "source" : "r\/WatchesCirclejerk"
+          "source" : "r\/ChineseWatches"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/Tudor"
         }
       ],
       "id" : "turtle",
-      "mentions" : 7,
-      "previousSentiment" : 0.16784952176734796,
-      "scoredMentions" : 4,
-      "sentiment" : 0.15797163738012307
+      "mentions" : 13,
+      "previousSentiment" : 0.1579716373801231,
+      "scoredMentions" : 8,
+      "sentiment" : 0.20014186883149662
     },
     {
       "contributors" : [
+        {
+          "count" : 1,
+          "source" : "Monochrome"
+        },
         {
           "count" : 1,
           "source" : "Time and Tide"
@@ -2633,8 +2710,14 @@
         }
       ],
       "id" : "ulysse-nardin",
-      "mentions" : 4,
-      "scoredMentions" : 2
+      "mentions" : 5,
+      "scoredMentions" : 3,
+      "sentiment" : 0.07274757025763391,
+      "topArticle" : {
+        "source" : "Monochrome",
+        "title" : "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
+        "url" : "https:\/\/monochrome-watches.com\/holthinrichs-x-sartory-billard-new-deco-where-art-nouveau-meets-art-deco-introducing-price\/"
+      }
     },
     {
       "contributors" : [
@@ -2652,26 +2735,26 @@
         },
         {
           "count" : 1,
+          "source" : "Hodinkee"
+        },
+        {
+          "count" : 1,
           "source" : "Monochrome"
         },
         {
           "count" : 1,
           "source" : "Worn & Wound"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/vintagewatches"
         }
       ],
       "id" : "vacheron-constantin",
-      "mentions" : 12,
-      "previousSentiment" : 0.25495025749830524,
-      "scoredMentions" : 10,
-      "sentiment" : 0.29428625194765623,
+      "mentions" : 13,
+      "previousSentiment" : 0.2942862519476563,
+      "scoredMentions" : 11,
+      "sentiment" : 0.30766379767554725,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "Vacheron Constantin’s Latest Grand Complication Is an Exercise in Engraving",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/12\/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves.html"
+        "source" : "Hodinkee",
+        "title" : "Photo Report: Volume 17, A Night Out In New York",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/vol-17-magazine-hublot"
       }
     },
     {
@@ -2679,6 +2762,10 @@
         {
           "count" : 2,
           "source" : "r\/MicrobrandWatches"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 1,
@@ -2691,18 +2778,14 @@
         {
           "count" : 1,
           "source" : "aBlogtoWatch"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/affordablewatches"
         }
       ],
       "id" : "vaer",
       "label" : "Vaer",
-      "mentions" : 6,
+      "mentions" : 7,
       "previousSentiment" : 0.016539501510560474,
-      "scoredMentions" : 3,
-      "sentiment" : 0.016539501510560477
+      "scoredMentions" : 4,
+      "sentiment" : 0.15028112110681824
     },
     {
       "contributors" : [
@@ -2766,18 +2849,18 @@
         }
       ],
       "id" : "zenith",
-      "mentions" : 39,
-      "previousSentiment" : 0.14075988865412453,
-      "scoredMentions" : 27,
-      "sentiment" : 0.09332177656904134,
+      "mentions" : 41,
+      "previousSentiment" : 0.09332177656904136,
+      "scoredMentions" : 28,
+      "sentiment" : 0.1036139739779888,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "Zenith Sets Sights on Higher Ground with Layoffs",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/10\/zenith-restructuring.html"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Lanco Barracuda, A Girard Perregaux Laureato, A Zenith Automatic, And A Longines Prototype",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-lanco-barracuda-a-girard-perregaux-laureato-a-zenith-automatic-and-a-longines-prototype"
       }
     }
   ],
-  "generatedAt" : "2026-12-04T09:02:39Z",
+  "generatedAt" : "2026-12-04T23:31:47Z",
   "schemaVersion" : 1,
   "sources" : [
     "Fratello",
