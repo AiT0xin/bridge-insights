@@ -29,25 +29,14 @@
       ],
       "id" : "a-lange-sohne",
       "mentions" : 14,
-      "previousSentiment" : 0.30971303251545346,
+      "previousSentiment" : 0.3097130325154534,
       "scoredMentions" : 14,
       "sentiment" : 0.30971303251545335,
       "topArticle" : {
-        "source" : "Revolution",
-        "title" : "A Closer Look: A. Lange &#038; Söhne Odysseus Platinum Limited Edition",
-        "url" : "https:\/\/revolutionwatch.com\/a-closer-look-a-lange-sohne-odysseus-platinum-limited-edition\/"
+        "source" : "Hodinkee",
+        "title" : "Introducing: The A. Lange & Söhne Odysseus Platinum",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-lange-and-sohne-odysseus-platinum"
       }
-    },
-    {
-      "contributors" : [
-        {
-          "count" : 1,
-          "source" : "WatchUSeek"
-        }
-      ],
-      "id" : "aquanaut",
-      "mentions" : 1,
-      "scoredMentions" : 1
     },
     {
       "contributors" : [
@@ -101,10 +90,6 @@
     {
       "contributors" : [
         {
-          "count" : 9,
-          "source" : "WatchUSeek"
-        },
-        {
           "count" : 4,
           "source" : "Watches by SJX"
         },
@@ -123,13 +108,17 @@
         {
           "count" : 2,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/vintagewatches"
         }
       ],
       "id" : "audemars-piguet",
-      "mentions" : 27,
-      "previousSentiment" : 0.15774347928409338,
-      "scoredMentions" : 25,
-      "sentiment" : 0.1741929136482626
+      "mentions" : 20,
+      "previousSentiment" : 0.17419291364826256,
+      "scoredMentions" : 18,
+      "sentiment" : 0.17104224577308114
     },
     {
       "contributors" : [
@@ -175,15 +164,19 @@
       "id" : "baltany",
       "label" : "Baltany",
       "mentions" : 9,
-      "previousSentiment" : 0.14024797741556544,
+      "previousSentiment" : -0.012454352836590247,
       "scoredMentions" : 4,
-      "sentiment" : -0.012454352836590243
+      "sentiment" : 0.3579168955036439
     },
     {
       "contributors" : [
         {
-          "count" : 4,
+          "count" : 5,
           "source" : "r\/MicrobrandWatches"
+        },
+        {
+          "count" : 4,
+          "source" : "r\/Watches"
         },
         {
           "count" : 3,
@@ -198,19 +191,15 @@
           "source" : "Worn & Wound"
         },
         {
-          "count" : 2,
-          "source" : "r\/Watches"
-        },
-        {
           "count" : 1,
           "source" : "Fratello"
         }
       ],
       "id" : "baltic",
-      "mentions" : 14,
+      "mentions" : 19,
       "previousSentiment" : 0.3075352469556655,
-      "scoredMentions" : 12,
-      "sentiment" : 0.3075352469556654
+      "scoredMentions" : 15,
+      "sentiment" : 0.30101025416756666
     },
     {
       "contributors" : [
@@ -226,8 +215,12 @@
     {
       "contributors" : [
         {
-          "count" : 41,
+          "count" : 46,
           "source" : "r\/Tudor"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/Watches"
         },
         {
           "count" : 2,
@@ -244,17 +237,13 @@
         {
           "count" : 1,
           "source" : "r\/MicrobrandWatches"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/Seiko"
         }
       ],
       "id" : "black-bay",
-      "mentions" : 50,
-      "previousSentiment" : 0.41350598246325887,
-      "scoredMentions" : 17,
-      "sentiment" : 0.32494297815738793
+      "mentions" : 56,
+      "previousSentiment" : 0.32494297815738793,
+      "scoredMentions" : 21,
+      "sentiment" : 0.2812828253920766
     },
     {
       "contributors" : [
@@ -296,6 +285,10 @@
           "source" : "Watches by SJX"
         },
         {
+          "count" : 3,
+          "source" : "r\/MicrobrandWatches"
+        },
+        {
           "count" : 2,
           "source" : "Monochrome"
         },
@@ -305,27 +298,23 @@
         },
         {
           "count" : 1,
-          "source" : "r\/MicrobrandWatches"
-        },
-        {
-          "count" : 1,
           "source" : "r\/Tudor"
         }
       ],
       "id" : "breguet",
-      "mentions" : 10,
-      "previousSentiment" : 0.3925206457673759,
-      "scoredMentions" : 9,
-      "sentiment" : 0.37439210455649424
+      "mentions" : 12,
+      "previousSentiment" : 0.3743921045564943,
+      "scoredMentions" : 10,
+      "sentiment" : 0.4321928941008449
     },
     {
       "contributors" : [
         {
-          "count" : 38,
+          "count" : 36,
           "source" : "r\/Breitling"
         },
         {
-          "count" : 6,
+          "count" : 8,
           "source" : "r\/Watches"
         },
         {
@@ -347,9 +336,9 @@
       ],
       "id" : "breitling",
       "mentions" : 59,
-      "previousSentiment" : 0.3315272507519393,
-      "scoredMentions" : 30,
-      "sentiment" : 0.3292790462745042,
+      "previousSentiment" : 0.32927904627450416,
+      "scoredMentions" : 34,
+      "sentiment" : 0.38696471699461443,
       "topArticle" : {
         "source" : "Time and Tide",
         "title" : "Breitling's New CEO Just Revealed Their 5-Year Plan &#124; House of Brands Ep. 1",
@@ -368,10 +357,6 @@
         },
         {
           "count" : 1,
-          "source" : "WatchUSeek"
-        },
-        {
-          "count" : 1,
           "source" : "Worn & Wound"
         },
         {
@@ -381,10 +366,10 @@
       ],
       "id" : "bremont",
       "label" : "Bremont",
-      "mentions" : 7,
+      "mentions" : 6,
       "previousSentiment" : -0.008371442492519168,
-      "scoredMentions" : 7,
-      "sentiment" : -0.008371442492519168
+      "scoredMentions" : 6,
+      "sentiment" : -0.05198095270432537
     },
     {
       "contributors" : [
@@ -427,7 +412,7 @@
           "source" : "r\/Watches"
         },
         {
-          "count" : 5,
+          "count" : 7,
           "source" : "r\/vintagewatches"
         },
         {
@@ -439,25 +424,25 @@
           "source" : "Worn & Wound"
         },
         {
-          "count" : 3,
-          "source" : "r\/affordablewatches"
+          "count" : 2,
+          "source" : "r\/WatchesCirclejerk"
         },
         {
-          "count" : 2,
-          "source" : "WatchUSeek"
+          "count" : 1,
+          "source" : "WatchForum.com"
         }
       ],
       "id" : "bulova",
       "label" : "Bulova",
-      "mentions" : 27,
-      "previousSentiment" : 0.391441677891463,
-      "scoredMentions" : 23,
-      "sentiment" : 0.4014358393128152
+      "mentions" : 25,
+      "previousSentiment" : 0.4014358393128151,
+      "scoredMentions" : 22,
+      "sentiment" : 0.42861908952439715
     },
     {
       "contributors" : [
         {
-          "count" : 13,
+          "count" : 15,
           "source" : "r\/Watches"
         },
         {
@@ -474,65 +459,69 @@
         },
         {
           "count" : 3,
-          "source" : "r\/gshock"
+          "source" : "r\/ChineseWatches"
         },
         {
-          "count" : 2,
-          "source" : "r\/ChineseWatches"
+          "count" : 3,
+          "source" : "r\/MicrobrandWatches"
         }
       ],
       "id" : "cartier",
-      "mentions" : 52,
-      "previousSentiment" : 0.2147775106038113,
-      "scoredMentions" : 41,
-      "sentiment" : 0.20663239198025407
+      "mentions" : 56,
+      "previousSentiment" : 0.20663239198025402,
+      "scoredMentions" : 43,
+      "sentiment" : 0.2066583674898501
     },
     {
       "contributors" : [
         {
-          "count" : 157,
+          "count" : 151,
           "source" : "r\/casio"
         },
         {
-          "count" : 34,
+          "count" : 39,
           "source" : "r\/gshock"
         },
         {
-          "count" : 16,
-          "source" : "r\/affordablewatches"
-        },
-        {
-          "count" : 10,
+          "count" : 13,
           "source" : "r\/Watches"
         },
         {
-          "count" : 5,
+          "count" : 13,
+          "source" : "r\/affordablewatches"
+        },
+        {
+          "count" : 4,
           "source" : "r\/WatchesCirclejerk"
         },
         {
           "count" : 3,
-          "source" : "WatchUSeek"
+          "source" : "aBlogtoWatch"
         }
       ],
       "id" : "casio",
-      "mentions" : 245,
-      "previousSentiment" : 0.13258533956366259,
-      "scoredMentions" : 149,
-      "sentiment" : 0.12402867576460162
+      "mentions" : 238,
+      "previousSentiment" : 0.12402867576460161,
+      "scoredMentions" : 145,
+      "sentiment" : 0.10528319200954306
     },
     {
       "contributors" : [
         {
           "count" : 5,
           "source" : "Omega Forums"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/Watches"
         }
       ],
       "id" : "certina",
       "label" : "Certina",
-      "mentions" : 5,
+      "mentions" : 7,
       "previousSentiment" : 0.42774838246637953,
-      "scoredMentions" : 4,
-      "sentiment" : 0.4277483824663795
+      "scoredMentions" : 5,
+      "sentiment" : 0.35922358628936113
     },
     {
       "contributors" : [
@@ -545,6 +534,10 @@
           "source" : "Fratello"
         },
         {
+          "count" : 2,
+          "source" : "r\/Watches"
+        },
+        {
           "count" : 1,
           "source" : "Hodinkee"
         },
@@ -555,17 +548,13 @@
         {
           "count" : 1,
           "source" : "WatchForum.com"
-        },
-        {
-          "count" : 1,
-          "source" : "Watches by SJX"
         }
       ],
       "id" : "chopard",
-      "mentions" : 11,
-      "previousSentiment" : 0.2974255774010386,
-      "scoredMentions" : 10,
-      "sentiment" : 0.32911272946424786
+      "mentions" : 12,
+      "previousSentiment" : 0.329112729464248,
+      "scoredMentions" : 11,
+      "sentiment" : 0.35436106844767923
     },
     {
       "contributors" : [
@@ -587,23 +576,23 @@
         },
         {
           "count" : 2,
-          "source" : "WatchUSeek"
+          "source" : "r\/casio"
         },
         {
-          "count" : 2,
-          "source" : "r\/casio"
+          "count" : 1,
+          "source" : "WatchUSeek"
         }
       ],
       "id" : "christopher-ward",
-      "mentions" : 22,
-      "previousSentiment" : 0.3053169614738578,
-      "scoredMentions" : 17,
-      "sentiment" : 0.3661933715619256
+      "mentions" : 21,
+      "previousSentiment" : 0.36619337156192555,
+      "scoredMentions" : 16,
+      "sentiment" : 0.38008045728454604
     },
     {
       "contributors" : [
         {
-          "count" : 28,
+          "count" : 33,
           "source" : "r\/Watches"
         },
         {
@@ -611,7 +600,7 @@
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 9,
+          "count" : 12,
           "source" : "r\/JapaneseWatches"
         },
         {
@@ -619,7 +608,7 @@
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 5,
+          "count" : 3,
           "source" : "WatchUSeek"
         },
         {
@@ -628,28 +617,19 @@
         }
       ],
       "id" : "citizen",
-      "mentions" : 86,
-      "previousSentiment" : 0.28042761672806116,
-      "scoredMentions" : 59,
-      "sentiment" : 0.259693212293622,
-      "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "That’s No Moon(phase): Hands-On With The Limited-Edition Citizen ATTESA Death Star II Watch",
-        "url" : "https:\/\/www.ablogtowatch.com\/thats-no-moonphase-hands-on-with-the-limited-edition-citizen-attesa-death-star-ii-watch\/"
-      }
+      "mentions" : 91,
+      "previousSentiment" : 0.259693212293622,
+      "scoredMentions" : 62,
+      "sentiment" : 0.2541948528082591
     },
     {
       "contributors" : [
         {
-          "count" : 29,
+          "count" : 27,
           "source" : "r\/rolex"
         },
         {
-          "count" : 2,
-          "source" : "WatchUSeek"
-        },
-        {
-          "count" : 2,
+          "count" : 3,
           "source" : "r\/Watches"
         },
         {
@@ -658,23 +638,27 @@
         },
         {
           "count" : 1,
+          "source" : "WatchUSeek"
+        },
+        {
+          "count" : 1,
           "source" : "r\/ChineseWatches"
         },
         {
           "count" : 1,
-          "source" : "r\/Tudor"
+          "source" : "r\/Seiko"
         }
       ],
       "id" : "datejust",
-      "mentions" : 37,
-      "previousSentiment" : 0.31913296666767466,
-      "scoredMentions" : 19,
-      "sentiment" : 0.24371401076784452
+      "mentions" : 36,
+      "previousSentiment" : 0.24371401076784452,
+      "scoredMentions" : 20,
+      "sentiment" : 0.2419479386153724
     },
     {
       "contributors" : [
         {
-          "count" : 20,
+          "count" : 16,
           "source" : "r\/rolex"
         },
         {
@@ -683,26 +667,26 @@
         },
         {
           "count" : 1,
-          "source" : "WatchUSeek"
-        },
-        {
-          "count" : 1,
           "source" : "aBlogtoWatch"
         },
         {
           "count" : 1,
-          "source" : "r\/Longines"
+          "source" : "r\/Seiko"
         },
         {
           "count" : 1,
-          "source" : "r\/Seiko"
+          "source" : "r\/Watches"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/vintagewatches"
         }
       ],
       "id" : "daytona",
-      "mentions" : 27,
-      "previousSentiment" : 0.18037107011438772,
-      "scoredMentions" : 11,
-      "sentiment" : 0.26105619475062597
+      "mentions" : 21,
+      "previousSentiment" : 0.2610561947506259,
+      "scoredMentions" : 8,
+      "sentiment" : 0.020370260314736446
     },
     {
       "contributors" : [
@@ -728,18 +712,18 @@
         },
         {
           "count" : 1,
-          "source" : "r\/ChineseWatches"
+          "source" : "r\/Watches"
         }
       ],
       "id" : "doxa",
-      "mentions" : 12,
-      "previousSentiment" : 0.2988077710956956,
-      "scoredMentions" : 10,
-      "sentiment" : 0.2848594009387307,
+      "mentions" : 11,
+      "previousSentiment" : 0.2848594009387308,
+      "scoredMentions" : 9,
+      "sentiment" : 0.24415165620079884,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "The Icon Now In Titanium: Doxa SUB 300 Ti5 Watches Hands-On",
-        "url" : "https:\/\/www.ablogtowatch.com\/the-icon-now-in-titanium-doxa-sub-300-ti5-watches-hands-on\/"
+        "source" : "Fratello",
+        "title" : "Hands-On With The Synchron Ti300M Poseidon Deep Black",
+        "url" : "https:\/\/www.fratellowatches.com\/hands-on-with-the-synchron-ti300m-poseidon-deep-black\/"
       }
     },
     {
@@ -747,10 +731,6 @@
         {
           "count" : 1,
           "source" : "The Watch Forum"
-        },
-        {
-          "count" : 1,
-          "source" : "WatchUSeek"
         },
         {
           "count" : 1,
@@ -762,14 +742,18 @@
         }
       ],
       "id" : "el-primero",
-      "mentions" : 4,
+      "mentions" : 3,
       "scoredMentions" : 1
     },
     {
       "contributors" : [
         {
-          "count" : 17,
+          "count" : 16,
           "source" : "r\/rolex"
+        },
+        {
+          "count" : 5,
+          "source" : "r\/Tudor"
         },
         {
           "count" : 4,
@@ -777,15 +761,11 @@
         },
         {
           "count" : 3,
-          "source" : "r\/Tudor"
+          "source" : "r\/Watches"
         },
         {
           "count" : 2,
           "source" : "WatchUSeek"
-        },
-        {
-          "count" : 2,
-          "source" : "r\/Watches"
         },
         {
           "count" : 1,
@@ -793,10 +773,10 @@
         }
       ],
       "id" : "explorer",
-      "mentions" : 31,
-      "previousSentiment" : 0.3825044484144585,
-      "scoredMentions" : 22,
-      "sentiment" : 0.3383447324946184
+      "mentions" : 34,
+      "previousSentiment" : 0.3383447324946183,
+      "scoredMentions" : 27,
+      "sentiment" : 0.3366385597691905
     },
     {
       "contributors" : [
@@ -819,22 +799,18 @@
         {
           "count" : 1,
           "source" : "WatchForum.com"
-        },
-        {
-          "count" : 1,
-          "source" : "WatchUSeek"
         }
       ],
       "id" : "f-p-journe",
-      "mentions" : 12,
-      "previousSentiment" : 0.124177870105952,
-      "scoredMentions" : 8,
-      "sentiment" : 0.13704362606978973
+      "mentions" : 11,
+      "previousSentiment" : 0.1370436260697897,
+      "scoredMentions" : 7,
+      "sentiment" : 0.16873461309288224
     },
     {
       "contributors" : [
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "r\/MicrobrandWatches"
         },
         {
@@ -847,8 +823,8 @@
         }
       ],
       "id" : "farer",
-      "mentions" : 6,
-      "previousSentiment" : 0.3514527517244218,
+      "mentions" : 7,
+      "previousSentiment" : 0.29365522297273083,
       "scoredMentions" : 3,
       "sentiment" : 0.2936552229727308
     },
@@ -908,22 +884,22 @@
       "id" : "furlan-marri",
       "label" : "Furlan Marri",
       "mentions" : 4,
-      "previousSentiment" : 0.13925454759947958,
+      "previousSentiment" : 0.26204888962646955,
       "scoredMentions" : 4,
       "sentiment" : 0.2620488896264695
     },
     {
       "contributors" : [
         {
-          "count" : 59,
+          "count" : 62,
           "source" : "r\/gshock"
         },
         {
-          "count" : 29,
+          "count" : 28,
           "source" : "r\/casio"
         },
         {
-          "count" : 6,
+          "count" : 5,
           "source" : "r\/Watches"
         },
         {
@@ -935,15 +911,15 @@
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 3,
-          "source" : "WatchUSeek"
+          "count" : 2,
+          "source" : "The Watch Forum"
         }
       ],
       "id" : "g-shock",
-      "mentions" : 117,
-      "previousSentiment" : 0.13774096039030193,
-      "scoredMentions" : 69,
-      "sentiment" : 0.15995755298928335
+      "mentions" : 116,
+      "previousSentiment" : 0.15995755298928332,
+      "scoredMentions" : 74,
+      "sentiment" : 0.11333316065424905
     },
     {
       "contributors" : [
@@ -970,6 +946,7 @@
       ],
       "id" : "girard-perregaux",
       "mentions" : 6,
+      "previousSentiment" : -0.00551421790073319,
       "scoredMentions" : 3,
       "sentiment" : -0.005514217900733189
     },
@@ -981,11 +958,11 @@
         },
         {
           "count" : 2,
-          "source" : "WatchUSeek"
+          "source" : "aBlogtoWatch"
         },
         {
-          "count" : 2,
-          "source" : "aBlogtoWatch"
+          "count" : 1,
+          "source" : "WatchUSeek"
         },
         {
           "count" : 1,
@@ -997,45 +974,41 @@
         }
       ],
       "id" : "glashutte-original",
-      "mentions" : 8,
+      "mentions" : 7,
       "previousSentiment" : 0.33842030838397996,
-      "scoredMentions" : 7,
-      "sentiment" : 0.3384203083839799
+      "scoredMentions" : 6,
+      "sentiment" : 0.36640097013053796
     },
     {
       "contributors" : [
         {
-          "count" : 9,
+          "count" : 8,
           "source" : "r\/rolex"
         },
         {
-          "count" : 3,
-          "source" : "WatchUSeek"
-        },
-        {
           "count" : 1,
-          "source" : "r\/ChineseWatches"
+          "source" : "WatchUSeek"
         }
       ],
       "id" : "gmt-master",
-      "mentions" : 13,
-      "previousSentiment" : 0.06079900103621185,
-      "scoredMentions" : 7,
-      "sentiment" : 0.06421512808717253
+      "mentions" : 9,
+      "previousSentiment" : 0.06421512808717253,
+      "scoredMentions" : 4,
+      "sentiment" : 0.2705932336067781
     },
     {
       "contributors" : [
         {
-          "count" : 5,
+          "count" : 7,
           "source" : "r\/JapaneseWatches"
         },
         {
-          "count" : 5,
+          "count" : 7,
           "source" : "r\/gshock"
         },
         {
-          "count" : 4,
-          "source" : "r\/WatchesCirclejerk"
+          "count" : 6,
+          "source" : "r\/Seiko"
         },
         {
           "count" : 3,
@@ -1047,14 +1020,14 @@
         },
         {
           "count" : 3,
-          "source" : "r\/Seiko"
+          "source" : "r\/Watches"
         }
       ],
       "id" : "grand-seiko",
-      "mentions" : 37,
-      "previousSentiment" : 0.2987011709068549,
-      "scoredMentions" : 27,
-      "sentiment" : 0.30160848273275476
+      "mentions" : 44,
+      "previousSentiment" : 0.3016084827327548,
+      "scoredMentions" : 35,
+      "sentiment" : 0.2933350399445263
     },
     {
       "contributors" : [
@@ -1074,7 +1047,7 @@
     {
       "contributors" : [
         {
-          "count" : 7,
+          "count" : 9,
           "source" : "r\/Watches"
         },
         {
@@ -1094,15 +1067,15 @@
           "source" : "r\/ChineseWatches"
         },
         {
-          "count" : 3,
-          "source" : "r\/Tudor"
+          "count" : 4,
+          "source" : "r\/affordablewatches"
         }
       ],
       "id" : "hamilton",
-      "mentions" : 49,
-      "previousSentiment" : 0.3284283928644151,
-      "scoredMentions" : 35,
-      "sentiment" : 0.3393396259148978
+      "mentions" : 48,
+      "previousSentiment" : 0.33933962591489775,
+      "scoredMentions" : 37,
+      "sentiment" : 0.3459860929523998
     },
     {
       "contributors" : [
@@ -1134,7 +1107,7 @@
       "id" : "hanhart",
       "label" : "Hanhart",
       "mentions" : 9,
-      "previousSentiment" : 0.6510656674856321,
+      "previousSentiment" : 0.5512451544961225,
       "scoredMentions" : 7,
       "sentiment" : 0.5512451544961227
     },
@@ -1159,7 +1132,7 @@
       ],
       "id" : "hermes",
       "mentions" : 4,
-      "previousSentiment" : 0.25048575622960934,
+      "previousSentiment" : 0.3414385916804896,
       "scoredMentions" : 4,
       "sentiment" : 0.34143859168048957
     },
@@ -1218,7 +1191,7 @@
       "id" : "islander",
       "label" : "Islander",
       "mentions" : 8,
-      "previousSentiment" : 0.4171055479453211,
+      "previousSentiment" : 0.42381831152353755,
       "scoredMentions" : 6,
       "sentiment" : 0.42381831152353744
     },
@@ -1242,18 +1215,18 @@
         },
         {
           "count" : 1,
-          "source" : "WatchUSeek"
+          "source" : "Watches by SJX"
         },
         {
           "count" : 1,
-          "source" : "Watches by SJX"
+          "source" : "Worn & Wound"
         }
       ],
       "id" : "iwc",
-      "mentions" : 12,
+      "mentions" : 11,
       "previousSentiment" : 0.33033960259828704,
       "scoredMentions" : 10,
-      "sentiment" : 0.3303396025982871
+      "sentiment" : 0.31668951219070696
     },
     {
       "contributors" : [
@@ -1262,7 +1235,7 @@
           "source" : "Time and Tide"
         },
         {
-          "count" : 4,
+          "count" : 5,
           "source" : "r\/Watches"
         },
         {
@@ -1283,32 +1256,32 @@
         }
       ],
       "id" : "jaeger-lecoultre",
-      "mentions" : 22,
-      "previousSentiment" : 0.2654307274958243,
+      "mentions" : 23,
+      "previousSentiment" : 0.24586143681227685,
       "scoredMentions" : 16,
-      "sentiment" : 0.2458614368122769
+      "sentiment" : 0.23200127997815137
     },
     {
       "contributors" : [
         {
-          "count" : 32,
+          "count" : 31,
           "source" : "r\/Longines"
         },
         {
-          "count" : 19,
+          "count" : 20,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 6,
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 5,
           "source" : "Omega Forums"
         },
         {
-          "count" : 5,
+          "count" : 4,
           "source" : "WatchUSeek"
-        },
-        {
-          "count" : 5,
-          "source" : "r\/vintagewatches"
         },
         {
           "count" : 3,
@@ -1316,15 +1289,10 @@
         }
       ],
       "id" : "longines",
-      "mentions" : 88,
-      "previousSentiment" : 0.21667261573054836,
-      "scoredMentions" : 61,
-      "sentiment" : 0.19906925755567142,
-      "topArticle" : {
-        "source" : "Fratello",
-        "title" : "Sunday Morning Showdown: Longines Conquest Chrono Ski Edition 2027 Vs. Gallet Multichron Pilot",
-        "url" : "https:\/\/www.fratellowatches.com\/sunday-morning-showdown-longines-conquest-chrono-ski-edition-2027-vs-gallet-multichron-pilot\/"
-      }
+      "mentions" : 87,
+      "previousSentiment" : 0.1990692575556714,
+      "scoredMentions" : 60,
+      "sentiment" : 0.18809221295424894
     },
     {
       "contributors" : [
@@ -1376,10 +1344,14 @@
       "mentions" : 8,
       "previousSentiment" : 0.24160986629081882,
       "scoredMentions" : 8,
-      "sentiment" : 0.24160986629081888
+      "sentiment" : 0.24160986629081885
     },
     {
       "contributors" : [
+        {
+          "count" : 4,
+          "source" : "r\/Watches"
+        },
         {
           "count" : 2,
           "source" : "Time and Tide"
@@ -1387,10 +1359,6 @@
         {
           "count" : 2,
           "source" : "WatchUSeek"
-        },
-        {
-          "count" : 2,
-          "source" : "r\/Watches"
         },
         {
           "count" : 1,
@@ -1407,10 +1375,10 @@
       ],
       "id" : "mido",
       "label" : "Mido",
-      "mentions" : 11,
-      "previousSentiment" : 0.3565395920062645,
-      "scoredMentions" : 7,
-      "sentiment" : 0.3024080468651972
+      "mentions" : 12,
+      "previousSentiment" : 0.3024080468651972,
+      "scoredMentions" : 9,
+      "sentiment" : 0.2980972812897215
     },
     {
       "contributors" : [
@@ -1440,10 +1408,10 @@
         }
       ],
       "id" : "ming",
-      "mentions" : 19,
+      "mentions" : 18,
       "previousSentiment" : 0.26811463059949525,
-      "scoredMentions" : 17,
-      "sentiment" : 0.2681146305994952
+      "scoredMentions" : 16,
+      "sentiment" : 0.2769006003926508
     },
     {
       "contributors" : [
@@ -1458,6 +1426,7 @@
       ],
       "id" : "monta",
       "mentions" : 7,
+      "previousSentiment" : 0.6909388452178488,
       "scoredMentions" : 3,
       "sentiment" : 0.6909388452178487
     },
@@ -1496,14 +1465,14 @@
         },
         {
           "count" : 1,
-          "source" : "r\/MicrobrandWatches"
+          "source" : "r\/affordablewatches"
         }
       ],
       "id" : "moonswatch",
-      "mentions" : 8,
-      "previousSentiment" : 0.39600075190388584,
-      "scoredMentions" : 7,
-      "sentiment" : 0.3708722878901553
+      "mentions" : 7,
+      "previousSentiment" : 0.3708722878901553,
+      "scoredMentions" : 6,
+      "sentiment" : 0.33317959220483895
     },
     {
       "contributors" : [
@@ -1531,9 +1500,9 @@
       "id" : "movado",
       "label" : "Movado",
       "mentions" : 9,
-      "previousSentiment" : 0.3851427095164678,
+      "previousSentiment" : 0.39128556665932496,
       "scoredMentions" : 7,
-      "sentiment" : 0.39128556665932496
+      "sentiment" : 0.39128556665932485
     },
     {
       "contributors" : [
@@ -1543,7 +1512,7 @@
         },
         {
           "count" : 1,
-          "source" : "r\/affordablewatches"
+          "source" : "r\/MicrobrandWatches"
         }
       ],
       "id" : "nautilus",
@@ -1553,8 +1522,12 @@
     {
       "contributors" : [
         {
-          "count" : 11,
+          "count" : 10,
           "source" : "r\/Breitling"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/Watches"
         },
         {
           "count" : 1,
@@ -1566,10 +1539,10 @@
         }
       ],
       "id" : "navitimer",
-      "mentions" : 13,
-      "previousSentiment" : 0.3892532791677116,
-      "scoredMentions" : 6,
-      "sentiment" : 0.4683469509946492
+      "mentions" : 15,
+      "previousSentiment" : 0.4683469509946493,
+      "scoredMentions" : 10,
+      "sentiment" : 0.45480184748670077
     },
     {
       "contributors" : [
@@ -1602,6 +1575,10 @@
           "source" : "aBlogtoWatch"
         },
         {
+          "count" : 2,
+          "source" : "r\/Watches"
+        },
+        {
           "count" : 1,
           "source" : "Fratello"
         },
@@ -1612,14 +1589,10 @@
         {
           "count" : 1,
           "source" : "r\/MicrobrandWatches"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/Watches"
         }
       ],
       "id" : "nomos",
-      "mentions" : 9,
+      "mentions" : 10,
       "previousSentiment" : 0.5294449742653098,
       "scoredMentions" : 6,
       "sentiment" : 0.5294449742653097
@@ -1627,15 +1600,15 @@
     {
       "contributors" : [
         {
-          "count" : 82,
+          "count" : 84,
           "source" : "Omega Forums"
         },
         {
-          "count" : 28,
+          "count" : 35,
           "source" : "r\/Watches"
         },
         {
-          "count" : 22,
+          "count" : 19,
           "source" : "r\/vintagewatches"
         },
         {
@@ -1652,20 +1625,20 @@
         }
       ],
       "id" : "omega",
-      "mentions" : 190,
-      "previousSentiment" : 0.24352551454772717,
-      "scoredMentions" : 137,
-      "sentiment" : 0.26311191282081586
+      "mentions" : 194,
+      "previousSentiment" : 0.26311191282081586,
+      "scoredMentions" : 142,
+      "sentiment" : 0.26243348598889094
     },
     {
       "contributors" : [
         {
-          "count" : 8,
-          "source" : "r\/JapaneseWatches"
+          "count" : 10,
+          "source" : "r\/Watches"
         },
         {
-          "count" : 7,
-          "source" : "r\/Watches"
+          "count" : 8,
+          "source" : "r\/JapaneseWatches"
         },
         {
           "count" : 4,
@@ -1685,10 +1658,10 @@
         }
       ],
       "id" : "orient",
-      "mentions" : 31,
-      "previousSentiment" : 0.1803319101944904,
-      "scoredMentions" : 22,
-      "sentiment" : 0.1486971450253305
+      "mentions" : 33,
+      "previousSentiment" : 0.1486971450253305,
+      "scoredMentions" : 25,
+      "sentiment" : 0.22566644492202992
     },
     {
       "contributors" : [
@@ -1697,12 +1670,12 @@
           "source" : "WatchUSeek"
         },
         {
-          "count" : 3,
-          "source" : "The Watch Forum"
+          "count" : 4,
+          "source" : "r\/Watches"
         },
         {
           "count" : 3,
-          "source" : "r\/Watches"
+          "source" : "The Watch Forum"
         },
         {
           "count" : 2,
@@ -1719,9 +1692,9 @@
       ],
       "id" : "oris",
       "mentions" : 19,
-      "previousSentiment" : 0.3302909016914417,
+      "previousSentiment" : 0.33890463458321973,
       "scoredMentions" : 15,
-      "sentiment" : 0.33890463458321984
+      "sentiment" : 0.3182495588395744
     },
     {
       "contributors" : [
@@ -1752,7 +1725,7 @@
       ],
       "id" : "panerai",
       "mentions" : 12,
-      "previousSentiment" : 0.22851019555078828,
+      "previousSentiment" : 0.19740203150995067,
       "scoredMentions" : 11,
       "sentiment" : 0.1974020315099507
     },
@@ -1776,7 +1749,7 @@
         },
         {
           "count" : 2,
-          "source" : "WatchUSeek"
+          "source" : "r\/MicrobrandWatches"
         },
         {
           "count" : 1,
@@ -1784,10 +1757,10 @@
         }
       ],
       "id" : "patek-philippe",
-      "mentions" : 24,
-      "previousSentiment" : 0.29964498542110335,
-      "scoredMentions" : 23,
-      "sentiment" : 0.31332551205640896,
+      "mentions" : 23,
+      "previousSentiment" : 0.3133255120564089,
+      "scoredMentions" : 22,
+      "sentiment" : 0.28917916604178867,
       "topArticle" : {
         "source" : "Watches by SJX",
         "title" : "The First Patek Philippe 3970 Resurfaces at Sotheby's",
@@ -1797,7 +1770,7 @@
     {
       "contributors" : [
         {
-          "count" : 16,
+          "count" : 19,
           "source" : "r\/Tudor"
         },
         {
@@ -1814,10 +1787,10 @@
         }
       ],
       "id" : "pelagos",
-      "mentions" : 21,
-      "previousSentiment" : 0.30603712670197714,
-      "scoredMentions" : 13,
-      "sentiment" : 0.2869648617384812
+      "mentions" : 24,
+      "previousSentiment" : 0.2869648617384811,
+      "scoredMentions" : 15,
+      "sentiment" : 0.10907565427439907
     },
     {
       "contributors" : [
@@ -1848,12 +1821,12 @@
           "source" : "r\/Seiko"
         },
         {
-          "count" : 4,
-          "source" : "r\/JapaneseWatches"
+          "count" : 2,
+          "source" : "WatchUSeek"
         },
         {
           "count" : 2,
-          "source" : "WatchUSeek"
+          "source" : "r\/Watches"
         },
         {
           "count" : 2,
@@ -1869,10 +1842,10 @@
         }
       ],
       "id" : "prospex",
-      "mentions" : 18,
-      "previousSentiment" : 0.168736078975047,
-      "scoredMentions" : 15,
-      "sentiment" : 0.18470384949771065
+      "mentions" : 17,
+      "previousSentiment" : 0.18470384949771065,
+      "scoredMentions" : 14,
+      "sentiment" : 0.27530735184387967
     },
     {
       "contributors" : [
@@ -1890,10 +1863,6 @@
         },
         {
           "count" : 1,
-          "source" : "r\/Seiko"
-        },
-        {
-          "count" : 1,
           "source" : "r\/Watches"
         },
         {
@@ -1902,10 +1871,10 @@
         }
       ],
       "id" : "rado",
-      "mentions" : 7,
+      "mentions" : 6,
       "previousSentiment" : 0.09039751676656303,
-      "scoredMentions" : 5,
-      "sentiment" : 0.09039751676656302
+      "scoredMentions" : 4,
+      "sentiment" : -0.011984638080466625
     },
     {
       "contributors" : [
@@ -1954,7 +1923,7 @@
       ],
       "id" : "reverso",
       "mentions" : 5,
-      "previousSentiment" : 0.1822222795834143,
+      "previousSentiment" : 0.12474722882732744,
       "scoredMentions" : 4,
       "sentiment" : 0.12474722882732744
     },
@@ -1976,47 +1945,43 @@
     {
       "contributors" : [
         {
-          "count" : 163,
+          "count" : 147,
           "source" : "r\/rolex"
         },
         {
-          "count" : 17,
+          "count" : 24,
           "source" : "r\/Tudor"
         },
         {
-          "count" : 17,
+          "count" : 19,
           "source" : "r\/Watches"
         },
         {
-          "count" : 14,
-          "source" : "WatchUSeek"
-        },
-        {
           "count" : 11,
-          "source" : "r\/WatchesCirclejerk"
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 8,
-          "source" : "r\/vintagewatches"
+          "source" : "r\/WatchesCirclejerk"
+        },
+        {
+          "count" : 7,
+          "source" : "WatchUSeek"
         }
       ],
       "id" : "rolex",
-      "mentions" : 284,
-      "previousSentiment" : 0.22668039236665827,
-      "scoredMentions" : 186,
-      "sentiment" : 0.21338697374752694,
+      "mentions" : 269,
+      "previousSentiment" : 0.2133869737475269,
+      "scoredMentions" : 184,
+      "sentiment" : 0.1926871740705607,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "The complete calendar alternatives to the Rolex Perpetual Padellone",
-        "url" : "https:\/\/timeandtidewatches.com\/complete-calendar-buying-guide\/"
+        "source" : "Fratello",
+        "title" : "The Watch And The Wearer: Bluey Truscott's Gold Rolex",
+        "url" : "https:\/\/www.fratellowatches.com\/the-watch-and-the-wearer-bluey-truscotts-gold-rolex\/"
       }
     },
     {
       "contributors" : [
-        {
-          "count" : 3,
-          "source" : "WatchUSeek"
-        },
         {
           "count" : 3,
           "source" : "Watches by SJX"
@@ -2039,15 +2004,15 @@
         }
       ],
       "id" : "royal-oak",
-      "mentions" : 10,
+      "mentions" : 7,
       "previousSentiment" : 0.27910353627097273,
-      "scoredMentions" : 9,
-      "sentiment" : 0.27910353627097273
+      "scoredMentions" : 6,
+      "sentiment" : 0.25856588418968024
     },
     {
       "contributors" : [
         {
-          "count" : 20,
+          "count" : 19,
           "source" : "r\/ChineseWatches"
         },
         {
@@ -2061,15 +2026,15 @@
       ],
       "id" : "san-martin",
       "label" : "San Martin",
-      "mentions" : 25,
-      "previousSentiment" : 0.3391756155880676,
+      "mentions" : 24,
+      "previousSentiment" : 0.4371226541567679,
       "scoredMentions" : 11,
-      "sentiment" : 0.4371226541567678
+      "sentiment" : 0.140780298863419
     },
     {
       "contributors" : [
         {
-          "count" : 8,
+          "count" : 10,
           "source" : "r\/Watches"
         },
         {
@@ -2094,10 +2059,10 @@
         }
       ],
       "id" : "santos",
-      "mentions" : 14,
-      "previousSentiment" : 0.2643412890271367,
-      "scoredMentions" : 11,
-      "sentiment" : 0.20247814999077127
+      "mentions" : 16,
+      "previousSentiment" : 0.2024781499907713,
+      "scoredMentions" : 12,
+      "sentiment" : 0.2397657375180162
     },
     {
       "contributors" : [
@@ -2106,16 +2071,16 @@
           "source" : "Omega Forums"
         },
         {
-          "count" : 11,
+          "count" : 15,
           "source" : "r\/Watches"
-        },
-        {
-          "count" : 6,
-          "source" : "r\/vintagewatches"
         },
         {
           "count" : 5,
           "source" : "WatchUSeek"
+        },
+        {
+          "count" : 5,
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 2,
@@ -2127,53 +2092,61 @@
         }
       ],
       "id" : "seamaster",
-      "mentions" : 58,
-      "previousSentiment" : 0.20377983461222718,
-      "scoredMentions" : 40,
-      "sentiment" : 0.2229114211618201
+      "mentions" : 61,
+      "previousSentiment" : 0.22291142116182008,
+      "scoredMentions" : 43,
+      "sentiment" : 0.2223227309103665
     },
     {
       "contributors" : [
         {
-          "count" : 113,
+          "count" : 121,
           "source" : "r\/Seiko"
         },
         {
-          "count" : 70,
+          "count" : 71,
           "source" : "r\/JapaneseWatches"
         },
         {
-          "count" : 34,
-          "source" : "r\/affordablewatches"
+          "count" : 32,
+          "source" : "r\/Watches"
         },
         {
-          "count" : 25,
-          "source" : "r\/Watches"
+          "count" : 32,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 15,
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 12,
+          "count" : 10,
           "source" : "WatchUSeek"
         }
       ],
       "id" : "seiko",
-      "mentions" : 334,
-      "previousSentiment" : 0.2850562510702151,
-      "scoredMentions" : 204,
-      "sentiment" : 0.2808029545237047
+      "mentions" : 343,
+      "previousSentiment" : 0.2808029545237047,
+      "scoredMentions" : 218,
+      "sentiment" : 0.299999630719956
     },
     {
       "contributors" : [
         {
-          "count" : 22,
+          "count" : 20,
           "source" : "r\/Seiko"
         },
         {
-          "count" : 5,
+          "count" : 6,
           "source" : "r\/JapaneseWatches"
+        },
+        {
+          "count" : 4,
+          "source" : "r\/affordablewatches"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/Watches"
         },
         {
           "count" : 2,
@@ -2182,21 +2155,13 @@
         {
           "count" : 2,
           "source" : "Time and Tide"
-        },
-        {
-          "count" : 2,
-          "source" : "r\/affordablewatches"
-        },
-        {
-          "count" : 2,
-          "source" : "r\/horology"
         }
       ],
       "id" : "seiko-5",
-      "mentions" : 41,
-      "previousSentiment" : 0.40172012412996966,
-      "scoredMentions" : 25,
-      "sentiment" : 0.3796683840632737
+      "mentions" : 45,
+      "previousSentiment" : 0.37966838406327374,
+      "scoredMentions" : 32,
+      "sentiment" : 0.3758027357313258
     },
     {
       "contributors" : [
@@ -2211,22 +2176,14 @@
         {
           "count" : 1,
           "source" : "Worn & Wound"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/ChineseWatches"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/affordablewatches"
         }
       ],
       "id" : "serica",
       "label" : "Serica",
-      "mentions" : 10,
+      "mentions" : 8,
       "previousSentiment" : 0.22113690083685023,
-      "scoredMentions" : 9,
-      "sentiment" : 0.22113690083685017
+      "scoredMentions" : 6,
+      "sentiment" : 0.015533993255719511
     },
     {
       "contributors" : [
@@ -2241,17 +2198,16 @@
       ],
       "id" : "sinn",
       "mentions" : 4,
-      "previousSentiment" : 0.68955926215779,
       "scoredMentions" : 2
     },
     {
       "contributors" : [
         {
-          "count" : 19,
+          "count" : 20,
           "source" : "Omega Forums"
         },
         {
-          "count" : 5,
+          "count" : 7,
           "source" : "r\/Watches"
         },
         {
@@ -2272,16 +2228,20 @@
         }
       ],
       "id" : "speedmaster",
-      "mentions" : 30,
-      "previousSentiment" : 0.34151689859843704,
-      "scoredMentions" : 21,
-      "sentiment" : 0.33813711998182383
+      "mentions" : 33,
+      "previousSentiment" : 0.3381371199818238,
+      "scoredMentions" : 23,
+      "sentiment" : 0.36033289132231594
     },
     {
       "contributors" : [
         {
           "count" : 2,
           "source" : "WatchUSeek"
+        },
+        {
+          "count" : 1,
+          "source" : "Omega Forums"
         },
         {
           "count" : 1,
@@ -2294,14 +2254,19 @@
       ],
       "id" : "squale",
       "label" : "Squale",
-      "mentions" : 4,
-      "scoredMentions" : 2
+      "mentions" : 5,
+      "scoredMentions" : 4,
+      "sentiment" : 0.37536996340118356
     },
     {
       "contributors" : [
         {
-          "count" : 28,
+          "count" : 27,
           "source" : "r\/rolex"
+        },
+        {
+          "count" : 4,
+          "source" : "r\/Tudor"
         },
         {
           "count" : 4,
@@ -2313,11 +2278,7 @@
         },
         {
           "count" : 2,
-          "source" : "r\/Tudor"
-        },
-        {
-          "count" : 1,
-          "source" : "Omega Forums"
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 1,
@@ -2325,10 +2286,10 @@
         }
       ],
       "id" : "submariner",
-      "mentions" : 42,
-      "previousSentiment" : 0.11977164615695605,
-      "scoredMentions" : 22,
-      "sentiment" : 0.1298010512971826
+      "mentions" : 43,
+      "previousSentiment" : 0.1298010512971826,
+      "scoredMentions" : 24,
+      "sentiment" : 0.13815935258804038
     },
     {
       "contributors" : [
@@ -2342,10 +2303,6 @@
         },
         {
           "count" : 3,
-          "source" : "WatchUSeek"
-        },
-        {
-          "count" : 3,
           "source" : "r\/vintagewatches"
         },
         {
@@ -2354,14 +2311,18 @@
         },
         {
           "count" : 2,
+          "source" : "WatchUSeek"
+        },
+        {
+          "count" : 2,
           "source" : "Worn & Wound"
         }
       ],
       "id" : "tag-heuer",
-      "mentions" : 29,
+      "mentions" : 28,
       "previousSentiment" : 0.25658624458781437,
       "scoredMentions" : 20,
-      "sentiment" : 0.2565862445878144
+      "sentiment" : 0.2565862445878143
     },
     {
       "contributors" : [
@@ -2375,6 +2336,10 @@
         },
         {
           "count" : 2,
+          "source" : "r\/MicrobrandWatches"
+        },
+        {
+          "count" : 2,
           "source" : "r\/casio"
         },
         {
@@ -2384,26 +2349,22 @@
         {
           "count" : 1,
           "source" : "The Watch Forum"
-        },
-        {
-          "count" : 1,
-          "source" : "Worn & Wound"
         }
       ],
       "id" : "tank",
-      "mentions" : 18,
-      "previousSentiment" : 0.15437158024368375,
-      "scoredMentions" : 14,
-      "sentiment" : 0.13993947283763963
+      "mentions" : 20,
+      "previousSentiment" : 0.1399394728376397,
+      "scoredMentions" : 15,
+      "sentiment" : 0.17719804138069345
     },
     {
       "contributors" : [
         {
-          "count" : 9,
+          "count" : 13,
           "source" : "r\/Watches"
         },
         {
-          "count" : 9,
+          "count" : 10,
           "source" : "r\/affordablewatches"
         },
         {
@@ -2424,90 +2385,90 @@
         }
       ],
       "id" : "timex",
-      "mentions" : 37,
-      "previousSentiment" : 0.09563837240845731,
-      "scoredMentions" : 28,
-      "sentiment" : 0.07456196412229907
+      "mentions" : 43,
+      "previousSentiment" : 0.0745619641222991,
+      "scoredMentions" : 33,
+      "sentiment" : 0.0987306958514519
     },
     {
       "contributors" : [
         {
-          "count" : 51,
+          "count" : 52,
           "source" : "r\/tissot"
         },
         {
-          "count" : 10,
-          "source" : "r\/affordablewatches"
+          "count" : 14,
+          "source" : "r\/Watches"
         },
         {
-          "count" : 8,
-          "source" : "r\/Watches"
+          "count" : 12,
+          "source" : "r\/affordablewatches"
         },
         {
           "count" : 4,
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 3,
-          "source" : "r\/MicrobrandWatches"
+          "count" : 4,
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 3,
-          "source" : "r\/vintagewatches"
+          "source" : "r\/MicrobrandWatches"
         }
       ],
       "id" : "tissot",
-      "mentions" : 88,
-      "previousSentiment" : 0.16329063840204938,
-      "scoredMentions" : 58,
-      "sentiment" : 0.18018103561617177
+      "mentions" : 97,
+      "previousSentiment" : 0.18018103561617177,
+      "scoredMentions" : 64,
+      "sentiment" : 0.2132883853351814
     },
     {
       "contributors" : [
         {
-          "count" : 105,
+          "count" : 125,
           "source" : "r\/Tudor"
         },
         {
-          "count" : 10,
+          "count" : 11,
           "source" : "r\/Watches"
         },
         {
-          "count" : 9,
+          "count" : 10,
           "source" : "r\/rolex"
         },
         {
-          "count" : 7,
+          "count" : 8,
+          "source" : "r\/vintagewatches"
+        },
+        {
+          "count" : 6,
           "source" : "r\/ChineseWatches"
         },
         {
-          "count" : 5,
-          "source" : "r\/Longines"
-        },
-        {
-          "count" : 4,
-          "source" : "r\/vintagewatches"
+          "count" : 3,
+          "source" : "Time and Tide"
         }
       ],
       "id" : "tudor",
-      "mentions" : 161,
-      "previousSentiment" : 0.28385212554397543,
-      "scoredMentions" : 94,
-      "sentiment" : 0.24165936985538206
+      "mentions" : 186,
+      "previousSentiment" : 0.24165936985538217,
+      "scoredMentions" : 107,
+      "sentiment" : 0.21878571454055615
     },
     {
       "contributors" : [
         {
-          "count" : 8,
+          "count" : 4,
           "source" : "r\/Seiko"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/JapaneseWatches"
         },
         {
           "count" : 2,
           "source" : "WatchUSeek"
-        },
-        {
-          "count" : 2,
-          "source" : "r\/JapaneseWatches"
         },
         {
           "count" : 1,
@@ -2523,10 +2484,10 @@
         }
       ],
       "id" : "turtle",
-      "mentions" : 16,
-      "previousSentiment" : 0.26874498570058486,
-      "scoredMentions" : 9,
-      "sentiment" : 0.2129897225939565
+      "mentions" : 13,
+      "previousSentiment" : 0.21298972259395654,
+      "scoredMentions" : 8,
+      "sentiment" : 0.24325098803453143
     },
     {
       "contributors" : [
@@ -2615,10 +2576,10 @@
         }
       ],
       "id" : "vacheron-constantin",
-      "mentions" : 22,
-      "previousSentiment" : 0.23397451746186443,
-      "scoredMentions" : 18,
-      "sentiment" : 0.23397451746186448
+      "mentions" : 23,
+      "previousSentiment" : 0.23397451746186454,
+      "scoredMentions" : 19,
+      "sentiment" : 0.2587777703585004
     },
     {
       "contributors" : [
@@ -2688,10 +2649,6 @@
         },
         {
           "count" : 4,
-          "source" : "r\/Watches"
-        },
-        {
-          "count" : 3,
           "source" : "r\/vintagewatches"
         },
         {
@@ -2701,16 +2658,20 @@
         {
           "count" : 2,
           "source" : "Time and Tide"
+        },
+        {
+          "count" : 2,
+          "source" : "Watches by SJX"
         }
       ],
       "id" : "zenith",
-      "mentions" : 31,
+      "mentions" : 29,
       "previousSentiment" : 0.14203388689865487,
-      "scoredMentions" : 21,
-      "sentiment" : 0.14203388689865487
+      "scoredMentions" : 20,
+      "sentiment" : 0.18689602538667613
     }
   ],
-  "generatedAt" : "2026-12-13T13:49:41Z",
+  "generatedAt" : "2026-12-14T06:43:54Z",
   "schemaVersion" : 1,
   "sources" : [
     "Fratello",
