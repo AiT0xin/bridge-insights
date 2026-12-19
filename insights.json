@@ -3,6 +3,16 @@
     {
       "contributingArticles" : [
         {
+          "source" : "Monochrome",
+          "title" : "Hands-on – A. Lange &#038; Söhne Saxonia Annual Calendar with Its New Reduced Diameter",
+          "url" : "https:\/\/monochrome-watches.com\/a-lange-sohne-saxonia-annual-calendar-36mm-review-price\/"
+        },
+        {
+          "source" : "Worn & Wound",
+          "title" : "Worn &#038; Wound’s Best of 2026 Readers’ Poll: Dress Watches",
+          "url" : "https:\/\/wornandwound.com\/worn-wounds-best-of-2026-readers-poll-dress-watches\/"
+        },
+        {
           "source" : "Watches by SJX",
           "title" : "Best of 2026: Complications",
           "url" : "https:\/\/watchesbysjx.com\/2026\/12\/best-of-2026-complications.html"
@@ -31,16 +41,6 @@
           "source" : "Watches by SJX",
           "title" : "A. Lange &#038; Söhne’s Platinum Odysseus is Low-Key Luxe",
           "url" : "https:\/\/watchesbysjx.com\/2026\/12\/lange-sohne-odysseus-platinum.html"
-        },
-        {
-          "source" : "Worn & Wound",
-          "title" : "Reminder: Micro Praha is this Weekend",
-          "url" : "https:\/\/wornandwound.com\/reminder-micro-praha-is-coming-soon\/"
-        },
-        {
-          "source" : "Fratello",
-          "title" : "Introducing: The New A. Lange &#038; Söhne Odysseus In Platinum",
-          "url" : "https:\/\/www.fratellowatches.com\/introducing-the-new-a-lange-sohne-odysseus-in-platinum\/"
         }
       ],
       "contributors" : [
@@ -62,26 +62,36 @@
         },
         {
           "count" : 2,
-          "source" : "r\/Watches"
+          "source" : "Worn & Wound"
         },
         {
-          "count" : 1,
-          "source" : "Fratello"
+          "count" : 2,
+          "source" : "r\/Watches"
         }
       ],
       "id" : "a-lange-sohne",
       "mentions" : 21,
-      "previousSentiment" : 0.3843936248403973,
+      "previousSentiment" : 0.35517132540108365,
       "scoredMentions" : 14,
-      "sentiment" : 0.35517132540108365,
+      "sentiment" : 0.395297730661902,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "Best of 2026: Complications",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/12\/best-of-2026-complications.html"
+        "source" : "Worn & Wound",
+        "title" : "Worn &#038; Wound’s Best of 2026 Readers’ Poll: Dress Watches",
+        "url" : "https:\/\/wornandwound.com\/worn-wounds-best-of-2026-readers-poll-dress-watches\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Monochrome",
+          "title" : "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
+          "url" : "https:\/\/monochrome-watches.com\/hands-on-video-review-armin-strom-tribute-squared-palladium-independent-watchmaking-price-specs\/"
+        },
+        {
+          "source" : "Watches by SJX",
+          "title" : "Armin Strom Revs Its Motor with the Tribute² Palladium",
+          "url" : "https:\/\/watchesbysjx.com\/2026\/12\/armin-strom-tribute2-palladium.html"
+        },
         {
           "source" : "Fratello",
           "title" : "Mike’s Best Watches Of 2026: Featuring Ming, Synchron, Formex, And Armin Strom",
@@ -111,16 +121,6 @@
           "source" : "Time and Tide",
           "title" : "New releases from Parmigiani Fleurier, Formex, Armin Strom, and more",
           "url" : "https:\/\/timeandtidewatches.com\/parmigiani-fluerier-formex-armin-strom-last-week-in-watches\/"
-        },
-        {
-          "source" : "Monochrome",
-          "title" : "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
-          "url" : "https:\/\/monochrome-watches.com\/hands-on-video-review-armin-strom-tribute-squared-palladium-independent-watchmaking-price-specs\/"
-        },
-        {
-          "source" : "Watches by SJX",
-          "title" : "Armin Strom Revs Its Motor with the Tribute² Palladium",
-          "url" : "https:\/\/watchesbysjx.com\/2026\/12\/armin-strom-tribute2-palladium.html"
         }
       ],
       "contributors" : [
@@ -148,13 +148,13 @@
       "id" : "armin-strom",
       "label" : "Armin Strom",
       "mentions" : 9,
-      "previousSentiment" : 0.3784603069608823,
+      "previousSentiment" : 0.36273024312336943,
       "scoredMentions" : 8,
-      "sentiment" : 0.36273024312336927,
+      "sentiment" : 0.36273015773273065,
       "topArticle" : {
-        "source" : "Fratello",
-        "title" : "Mike’s Best Watches Of 2026: Featuring Ming, Synchron, Formex, And Armin Strom",
-        "url" : "https:\/\/www.fratellowatches.com\/mikes-best-watches-of-2026-featuring-ming-synchron-formex-and-more\/"
+        "source" : "Monochrome",
+        "title" : "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
+        "url" : "https:\/\/monochrome-watches.com\/hands-on-video-review-armin-strom-tribute-squared-palladium-independent-watchmaking-price-specs\/"
       }
     },
     {
@@ -179,6 +179,11 @@
     {
       "contributingArticles" : [
         {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
+        {
           "source" : "Time and Tide",
           "title" : "AP launches its CPO with restrictions and Norman Foster designs a watch",
           "url" : "https:\/\/timeandtidewatches.com\/ap-launches-its-cpo-with-restrictions-and-norman-foster-designs-a-watch-friday-wind-down\/"
@@ -200,7 +205,7 @@
         },
         {
           "source" : "Watches by SJX",
-          "title" : "Richard Mille's RM 63-1 Dizzy Hands Makes Punctuality Optional",
+          "title" : "Richard Mille's RM 63-01 Dizzy Hands Makes Punctuality Optional",
           "url" : "https:\/\/watchesbysjx.com\/2026\/12\/richard-mille-rm63-1-dizzy-hands.html"
         },
         {
@@ -212,25 +217,16 @@
           "source" : "aBlogtoWatch",
           "title" : "aBlogtoWatch Weekly Podcast #246: The Essential G-Shock, Audemars Piguet's Pre-Owned Problem, And What's Happening At Zenith?",
           "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weekly-podcast-246-the-essential-g-shock-audemars-piguets-pre-owned-problem-and-whats-happening-at-zenith\/"
-        },
-        {
-          "source" : "Hodinkee",
-          "title" : "The Business of Watches Podcast: The Most Important Watch Business News Of 2026",
-          "url" : "https:\/\/www.hodinkee.com\/articles\/the-most-important-watch-business-news-of-2026"
         }
       ],
       "contributors" : [
         {
           "count" : 4,
-          "source" : "Watches by SJX"
-        },
-        {
-          "count" : 3,
           "source" : "Hodinkee"
         },
         {
-          "count" : 3,
-          "source" : "r\/vintagewatches"
+          "count" : 4,
+          "source" : "Watches by SJX"
         },
         {
           "count" : 2,
@@ -238,22 +234,26 @@
         },
         {
           "count" : 2,
-          "source" : "WatchForum.com"
+          "source" : "WatchUSeek"
         },
         {
           "count" : 2,
-          "source" : "WatchUSeek"
+          "source" : "aBlogtoWatch"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/rolex"
         }
       ],
       "id" : "audemars-piguet",
-      "mentions" : 26,
-      "previousSentiment" : 0.12093246296862648,
-      "scoredMentions" : 23,
-      "sentiment" : 0.15973489572524055,
+      "mentions" : 24,
+      "previousSentiment" : 0.15973489572524052,
+      "scoredMentions" : 21,
+      "sentiment" : 0.15460518364088519,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "aBlogtoWatch Weeky Podcast #244: A New Era For Hublot, AP's Royal Oak Jewelry Collection, And IWC's Ingenieur Revival",
-        "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weeky-podcast-244-a-new-era-for-hublot-aps-royal-oak-jewelry-collection-and-iwcs-ingenieur-revival\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
@@ -294,23 +294,19 @@
         },
         {
           "count" : 1,
-          "source" : "r\/Tudor"
-        },
-        {
-          "count" : 1,
           "source" : "r\/tissot"
         }
       ],
       "id" : "awake",
       "label" : "Awake",
-      "mentions" : 9,
-      "previousSentiment" : 0.4679608916405589,
-      "scoredMentions" : 8,
-      "sentiment" : 0.4679608916405589,
+      "mentions" : 8,
+      "previousSentiment" : 0.467960891640559,
+      "scoredMentions" : 7,
+      "sentiment" : 0.4015981618749244,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "Awake looks to nature for inspiration for three new Frosted Leaf models",
-        "url" : "https:\/\/timeandtidewatches.com\/awake-frosted-leaf-core-models-introducing\/"
+        "source" : "aBlogtoWatch",
+        "title" : "The Superlative Podcast: Lilian Thibault of AWAKE Watches On Making Métiers d’Art More Accessible",
+        "url" : "https:\/\/www.ablogtowatch.com\/the-superlative-podcast-lilian-thibault-of-awake-watches-on-making-metiers-dart-more-accessible\/"
       }
     },
     {
@@ -319,7 +315,7 @@
       ],
       "contributors" : [
         {
-          "count" : 13,
+          "count" : 12,
           "source" : "r\/ChineseWatches"
         },
         {
@@ -341,10 +337,10 @@
       ],
       "id" : "baltany",
       "label" : "Baltany",
-      "mentions" : 17,
-      "previousSentiment" : -0.12193157479671454,
+      "mentions" : 16,
+      "previousSentiment" : 0.3148247991560084,
       "scoredMentions" : 8,
-      "sentiment" : 0.3148247991560085
+      "sentiment" : 0.2973569223761617
     },
     {
       "contributingArticles" : [
@@ -390,14 +386,6 @@
           "source" : "Time and Tide"
         },
         {
-          "count" : 4,
-          "source" : "r\/Watches"
-        },
-        {
-          "count" : 3,
-          "source" : "r\/MicrobrandWatches"
-        },
-        {
           "count" : 2,
           "source" : "Monochrome"
         },
@@ -407,18 +395,26 @@
         },
         {
           "count" : 2,
+          "source" : "r\/Watches"
+        },
+        {
+          "count" : 2,
           "source" : "r\/affordablewatches"
+        },
+        {
+          "count" : 1,
+          "source" : "Fratello"
         }
       ],
       "id" : "baltic",
-      "mentions" : 21,
-      "previousSentiment" : 0.31791557012176763,
-      "scoredMentions" : 16,
-      "sentiment" : 0.2897344540634774,
+      "mentions" : 17,
+      "previousSentiment" : 0.28973445406347736,
+      "scoredMentions" : 12,
+      "sentiment" : 0.288902060792176,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "Baltic tackles The Rift with a new limited-edition 34mm Hermétique",
-        "url" : "https:\/\/timeandtidewatches.com\/baltic-hermetique-the-rift-introducing\/"
+        "source" : "Worn & Wound",
+        "title" : "Recap: A Sneak Peek Showroom Event with Baltic and their New Stepgraph Pebble",
+        "url" : "https:\/\/wornandwound.com\/recap-a-sneak-peek-showroom-event-with-baltic-and-their-new-stepgraph-pebble\/"
       }
     },
     {
@@ -469,6 +465,11 @@
     {
       "contributingArticles" : [
         {
+          "source" : "Worn & Wound",
+          "title" : "My Year in Watches: Watchmakers are Giving Themselves Permission to Have More Fun",
+          "url" : "https:\/\/wornandwound.com\/my-year-in-watches-watchmakers-are-giving-themselves-permission-to-have-more-fun\/"
+        },
+        {
           "source" : "Monochrome",
           "title" : "Introducing – The Breguet Classique 7155 Chinese New Year 2027, Celebrating The Year of the Goat",
           "url" : "https:\/\/monochrome-watches.com\/introducing-breguet-classique-7155-chinese-new-year-2027-year-of-the-goat-limited-edition-specs-price\/"
@@ -492,11 +493,6 @@
           "source" : "Hodinkee",
           "title" : "Hands-On: The Berneron Mirage Miroir",
           "url" : "https:\/\/www.hodinkee.com\/articles\/berneron-mirage-miroir"
-        },
-        {
-          "source" : "Worn & Wound",
-          "title" : "My Year in Watches: Watchmakers are Giving Themselves Permission to Have More Fun",
-          "url" : "https:\/\/wornandwound.com\/my-year-in-watches-watchmakers-are-giving-themselves-permission-to-have-more-fun\/"
         }
       ],
       "contributors" : [
@@ -527,17 +523,27 @@
       ],
       "id" : "breguet",
       "mentions" : 12,
-      "previousSentiment" : 0.3402718473288043,
+      "previousSentiment" : 0.3632687192542271,
       "scoredMentions" : 9,
-      "sentiment" : 0.3632687192542272,
+      "sentiment" : 0.3632687324738337,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "Insight: Modern Escapement Developments Part II",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/11\/insight-modern-escapement-developments-part-ii.html"
+        "source" : "Worn & Wound",
+        "title" : "My Year in Watches: Watchmakers are Giving Themselves Permission to Have More Fun",
+        "url" : "https:\/\/wornandwound.com\/my-year-in-watches-watchmakers-are-giving-themselves-permission-to-have-more-fun\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
+        {
+          "source" : "Hodinkee",
+          "title" : "In Partnership - Dialed In: Breitling Launches New Navitimers with Watches of Switzerland Exclusive",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/breitling-launches-new-navitimers-with-watches-of-switzerland-exclusive"
+        },
         {
           "source" : "Time and Tide",
           "title" : "Breitling turns back the clock to the 1960s with two new Twin Jet Navitimers",
@@ -564,31 +570,31 @@
           "source" : "r\/Watches"
         },
         {
-          "count" : 6,
+          "count" : 5,
           "source" : "r\/vintagewatches"
+        },
+        {
+          "count" : 3,
+          "source" : "WatchUSeek"
+        },
+        {
+          "count" : 2,
+          "source" : "Hodinkee"
         },
         {
           "count" : 2,
           "source" : "Omega Forums"
-        },
-        {
-          "count" : 2,
-          "source" : "Time and Tide"
-        },
-        {
-          "count" : 2,
-          "source" : "WatchUSeek"
         }
       ],
       "id" : "breitling",
-      "mentions" : 75,
-      "previousSentiment" : 0.21778660466258012,
-      "scoredMentions" : 45,
-      "sentiment" : 0.24758336417560767,
+      "mentions" : 78,
+      "previousSentiment" : 0.24758336417560778,
+      "scoredMentions" : 46,
+      "sentiment" : 0.26841192539511227,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "Gallet relaunch explained: More affordable Breitling-backed tool watches &#124; House of Brands Ep. 2",
-        "url" : "https:\/\/timeandtidewatches.com\/gallet-relaunch-house-of-brands-ep-2-video\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
@@ -600,8 +606,8 @@
         },
         {
           "source" : "Time and Tide",
-          "title" : "Istanbul Watch Festival 2026 brings watchmaking and customisation to the Bosphorus",
-          "url" : "https:\/\/timeandtidewatches.com\/istanbul-watch-festival-events\/"
+          "title" : "Bremont unveils its latest limited edition diver, the Supermarine Full Ceramic Deep Blue",
+          "url" : "https:\/\/timeandtidewatches.com\/bremont-supermarine-full-ceramic-deep-blue-introducing\/"
         },
         {
           "source" : "Worn & Wound",
@@ -617,18 +623,14 @@
         {
           "count" : 1,
           "source" : "Worn & Wound"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/Longines"
         }
       ],
       "id" : "bremont",
       "label" : "Bremont",
-      "mentions" : 5,
-      "previousSentiment" : -0.21358499772381045,
-      "scoredMentions" : 4,
-      "sentiment" : -0.12213078370783484,
+      "mentions" : 4,
+      "previousSentiment" : -0.12213078370783481,
+      "scoredMentions" : 3,
+      "sentiment" : -0.08706680426374082,
       "topArticle" : {
         "source" : "Time and Tide",
         "title" : "Bremont adds its Perpetual Calendar GMT Monopusher to its Supernova collection",
@@ -669,28 +671,24 @@
           "source" : "Worn & Wound"
         },
         {
-          "count" : 3,
-          "source" : "r\/Watches"
-        },
-        {
           "count" : 2,
           "source" : "Time and Tide"
         },
         {
-          "count" : 1,
-          "source" : "Fratello"
+          "count" : 2,
+          "source" : "r\/Watches"
         },
         {
           "count" : 1,
-          "source" : "r\/MicrobrandWatches"
+          "source" : "Fratello"
         }
       ],
       "id" : "brew",
       "label" : "Brew",
-      "mentions" : 10,
-      "previousSentiment" : 0.43418624163698405,
-      "scoredMentions" : 8,
-      "sentiment" : 0.3836064563912805,
+      "mentions" : 8,
+      "previousSentiment" : 0.3836064563912804,
+      "scoredMentions" : 6,
+      "sentiment" : 0.3456898458038146,
       "topArticle" : {
         "source" : "Fratello",
         "title" : "Poolside In December: Introducing The Brew Metric Automatic 10th Anniversary",
@@ -699,6 +697,16 @@
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Worn & Wound",
+          "title" : "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
+          "url" : "https:\/\/wornandwound.com\/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more\/"
+        },
+        {
+          "source" : "aBlogtoWatch",
+          "title" : "Bulova Honors An American Racing Legend With The Shelby Racer Chronograph Watch",
+          "url" : "https:\/\/www.ablogtowatch.com\/bulova-honors-an-american-racing-legend-with-the-shelby-racer-chronograph-watch\/"
+        },
         {
           "source" : "Worn & Wound",
           "title" : "eBay Finds: A Collector Grade Omega Constellation, and So Many Seikos!",
@@ -718,16 +726,6 @@
           "source" : "aBlogtoWatch",
           "title" : "The Bulova Lunar Pilot ‘Black Hole’ Watch Is A Sharp, Compact, Cosmically Black Tribute To Apollo 15",
           "url" : "https:\/\/www.ablogtowatch.com\/the-bulova-lunar-pilot-black-hole-watch-is-a-sharp-compact-cosmically-black-tribute-to-apollo-15\/"
-        },
-        {
-          "source" : "Worn & Wound",
-          "title" : "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
-          "url" : "https:\/\/wornandwound.com\/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more\/"
-        },
-        {
-          "source" : "aBlogtoWatch",
-          "title" : "Bulova Honors An American Racing Legend With The Shelby Racer Chronograph Watch",
-          "url" : "https:\/\/www.ablogtowatch.com\/bulova-honors-an-american-racing-legend-with-the-shelby-racer-chronograph-watch\/"
         }
       ],
       "contributors" : [
@@ -736,12 +734,12 @@
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 6,
-          "source" : "r\/Watches"
+          "count" : 4,
+          "source" : "aBlogtoWatch"
         },
         {
           "count" : 4,
-          "source" : "aBlogtoWatch"
+          "source" : "r\/Watches"
         },
         {
           "count" : 4,
@@ -758,14 +756,14 @@
       ],
       "id" : "bulova",
       "label" : "Bulova",
-      "mentions" : 28,
-      "previousSentiment" : 0.35499706475543363,
-      "scoredMentions" : 25,
-      "sentiment" : 0.40430665477956845,
+      "mentions" : 26,
+      "previousSentiment" : 0.4043066547795684,
+      "scoredMentions" : 23,
+      "sentiment" : 0.37893818768991744,
       "topArticle" : {
         "source" : "aBlogtoWatch",
-        "title" : "New Release: Bulova X Pantone Surveyor Aqua Splash Watches",
-        "url" : "https:\/\/www.ablogtowatch.com\/new-release-bulova-x-pantone-surveyor-aqua-splash-watches\/"
+        "title" : "Bulova Honors An American Racing Legend With The Shelby Racer Chronograph Watch",
+        "url" : "https:\/\/www.ablogtowatch.com\/bulova-honors-an-american-racing-legend-with-the-shelby-racer-chronograph-watch\/"
       }
     },
     {
@@ -813,16 +811,12 @@
       ],
       "contributors" : [
         {
-          "count" : 16,
+          "count" : 14,
           "source" : "r\/Watches"
         },
         {
-          "count" : 11,
+          "count" : 6,
           "source" : "r\/vintagewatches"
-        },
-        {
-          "count" : 4,
-          "source" : "r\/gshock"
         },
         {
           "count" : 4,
@@ -835,17 +829,21 @@
         {
           "count" : 3,
           "source" : "Watches by SJX"
+        },
+        {
+          "count" : 3,
+          "source" : "r\/ChineseWatches"
         }
       ],
       "id" : "cartier",
-      "mentions" : 68,
-      "previousSentiment" : 0.2145726547602384,
-      "scoredMentions" : 53,
-      "sentiment" : 0.21092293315452143,
+      "mentions" : 57,
+      "previousSentiment" : 0.21092293315452143,
+      "scoredMentions" : 44,
+      "sentiment" : 0.24001476651046164,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "Vacheron Constantin's Fiftysix in Shades of Grey",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/11\/vacheron-constantin-fiftysix.html"
+        "source" : "Time and Tide",
+        "title" : "The Cartier Roadster is the sports watch only Cartier could make",
+        "url" : "https:\/\/timeandtidewatches.com\/the-cartier-roadster-is-the-sports-watch-only-cartier-could-make\/"
       }
     },
     {
@@ -873,20 +871,20 @@
       ],
       "contributors" : [
         {
-          "count" : 120,
+          "count" : 117,
           "source" : "r\/casio"
         },
         {
-          "count" : 38,
+          "count" : 30,
           "source" : "r\/gshock"
         },
         {
           "count" : 17,
-          "source" : "r\/Watches"
+          "source" : "r\/affordablewatches"
         },
         {
-          "count" : 17,
-          "source" : "r\/affordablewatches"
+          "count" : 16,
+          "source" : "r\/Watches"
         },
         {
           "count" : 5,
@@ -898,14 +896,14 @@
         }
       ],
       "id" : "casio",
-      "mentions" : 224,
-      "previousSentiment" : 0.14764689217812435,
-      "scoredMentions" : 139,
-      "sentiment" : 0.16178793385619925,
+      "mentions" : 212,
+      "previousSentiment" : 0.1617879338561993,
+      "scoredMentions" : 128,
+      "sentiment" : 0.1705635224312849,
       "topArticle" : {
         "source" : "aBlogtoWatch",
-        "title" : "MIP, Solar Charging, And Bluetooth Raise The Standard For Entry-Level Casio G-Shock Watches With The GWBX5600: Review",
-        "url" : "https:\/\/www.ablogtowatch.com\/mip-solar-charging-and-bluetooth-raise-the-standard-for-entry-level-casio-g-shock-watches-with-the-gwbx5600-review\/"
+        "title" : "Hands-On Debut: Limited-Edition Casio G-Shock MR-G MRGD5000 Watch Renders A Classic Shape In Sapphire",
+        "url" : "https:\/\/www.ablogtowatch.com\/hands-on-debut-the-limited-edition-casio-g-shock-mr-g-mrgd5000-watch-renders-a-classic-shape-in-sapphire\/"
       }
     },
     {
@@ -918,7 +916,7 @@
           "source" : "r\/Watches"
         },
         {
-          "count" : 2,
+          "count" : 1,
           "source" : "Omega Forums"
         },
         {
@@ -928,13 +926,18 @@
       ],
       "id" : "certina",
       "label" : "Certina",
-      "mentions" : 7,
-      "previousSentiment" : 0.1103694722101092,
+      "mentions" : 6,
+      "previousSentiment" : 0.017628910748064525,
       "scoredMentions" : 5,
-      "sentiment" : 0.017628910748064525
+      "sentiment" : 0.17095272576242687
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "aBlogtoWatch",
+          "title" : "Chopard's 2026 Holiday Season Watch Gift Guide For Both Him &#038; Her",
+          "url" : "https:\/\/www.ablogtowatch.com\/chopards-2026-holiday-season-watch-gift-guide-for-both-him-her\/"
+        },
         {
           "source" : "Fratello",
           "title" : "RJ’s Best Watches Of 2026: Featuring Piaget, Chopard, Fleming, Rolex, And More",
@@ -964,11 +967,6 @@
           "source" : "Fratello",
           "title" : "Hands-On With The Lucent Steel Chopard Alpine Eagle 41 XP Flying Tourbillon With Diamonds",
           "url" : "https:\/\/www.fratellowatches.com\/hands-on-with-the-chopard-alpine-eagle-41-xp-flying-tourbillon\/"
-        },
-        {
-          "source" : "aBlogtoWatch",
-          "title" : "Chopard's 2026 Holiday Season Watch Gift Guide For Both Him &#038; Her",
-          "url" : "https:\/\/www.ablogtowatch.com\/chopards-2026-holiday-season-watch-gift-guide-for-both-him-her\/"
         }
       ],
       "contributors" : [
@@ -999,13 +997,13 @@
       ],
       "id" : "chopard",
       "mentions" : 11,
-      "previousSentiment" : 0.288116533789287,
+      "previousSentiment" : 0.3437741904394328,
       "scoredMentions" : 10,
-      "sentiment" : 0.3437741904394328,
+      "sentiment" : 0.3437741720923781,
       "topArticle" : {
-        "source" : "Fratello",
-        "title" : "RJ’s Best Watches Of 2026: Featuring Piaget, Chopard, Fleming, Rolex, And More",
-        "url" : "https:\/\/www.fratellowatches.com\/rjs-best-watches-of-2026-featuring-piaget-chopard-fleming-rolex-and-more\/"
+        "source" : "aBlogtoWatch",
+        "title" : "Chopard's 2026 Holiday Season Watch Gift Guide For Both Him &#038; Her",
+        "url" : "https:\/\/www.ablogtowatch.com\/chopards-2026-holiday-season-watch-gift-guide-for-both-him-her\/"
       }
     },
     {
@@ -1033,12 +1031,12 @@
       ],
       "contributors" : [
         {
-          "count" : 8,
-          "source" : "r\/MicrobrandWatches"
-        },
-        {
           "count" : 7,
           "source" : "r\/Watches"
+        },
+        {
+          "count" : 5,
+          "source" : "r\/MicrobrandWatches"
         },
         {
           "count" : 4,
@@ -1058,14 +1056,14 @@
         }
       ],
       "id" : "christopher-ward",
-      "mentions" : 31,
-      "previousSentiment" : 0.23128476421011285,
-      "scoredMentions" : 21,
-      "sentiment" : 0.19463166465133072,
+      "mentions" : 28,
+      "previousSentiment" : 0.1946316646513307,
+      "scoredMentions" : 18,
+      "sentiment" : 0.2029658107908856,
       "topArticle" : {
         "source" : "Time and Tide",
-        "title" : "Why the latest Christopher Ward x Mr Jones collab is more than just a pretty song bird",
-        "url" : "https:\/\/timeandtidewatches.com\/christopher-ward-x-mr-jones-bel-canto-lucia-interview\/"
+        "title" : "The Christopher Ward C1 Loco Classic proves a change of clothes can make all the difference",
+        "url" : "https:\/\/timeandtidewatches.com\/christopher-ward-c1-loco-classic-hands-on\/"
       }
     },
     {
@@ -1113,7 +1111,7 @@
       ],
       "contributors" : [
         {
-          "count" : 24,
+          "count" : 19,
           "source" : "r\/Watches"
         },
         {
@@ -1122,26 +1120,26 @@
         },
         {
           "count" : 10,
-          "source" : "r\/JapaneseWatches"
+          "source" : "r\/vintagewatches"
         },
         {
-          "count" : 10,
-          "source" : "r\/vintagewatches"
+          "count" : 9,
+          "source" : "r\/JapaneseWatches"
         },
         {
           "count" : 8,
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 5,
+          "count" : 7,
           "source" : "WatchUSeek"
         }
       ],
       "id" : "citizen",
-      "mentions" : 95,
-      "previousSentiment" : 0.3068735982097556,
-      "scoredMentions" : 62,
-      "sentiment" : 0.3019323695861344,
+      "mentions" : 90,
+      "previousSentiment" : 0.30193236958613445,
+      "scoredMentions" : 59,
+      "sentiment" : 0.30169095228229786,
       "topArticle" : {
         "source" : "Fratello",
         "title" : "Introducing: Two Campanola Small Second Mechanical Limited Editions",
@@ -1199,7 +1197,7 @@
       ],
       "id" : "doxa",
       "mentions" : 15,
-      "previousSentiment" : 0.41368177291829705,
+      "previousSentiment" : 0.3746343400804991,
       "scoredMentions" : 14,
       "sentiment" : 0.3746343400804991,
       "topArticle" : {
@@ -1222,10 +1220,6 @@
           "source" : "r\/horology"
         },
         {
-          "count" : 2,
-          "source" : "r\/vintagewatches"
-        },
-        {
           "count" : 1,
           "source" : "Hodinkee"
         },
@@ -1240,18 +1234,22 @@
         {
           "count" : 1,
           "source" : "aBlogtoWatch"
+        },
+        {
+          "count" : 1,
+          "source" : "r\/vintagewatches"
         }
       ],
       "id" : "ebel",
       "label" : "Ebel",
-      "mentions" : 8,
+      "mentions" : 7,
       "previousSentiment" : 0.0041679381281137014,
-      "scoredMentions" : 5,
-      "sentiment" : 0.0041679381281137014,
+      "scoredMentions" : 4,
+      "sentiment" : -0.02105240060016518,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "Time Machines: Accidentally Ahead Of The Investor Curve With The Ebel Sport Chronograph ‘El Primero’ Watch",
-        "url" : "https:\/\/www.ablogtowatch.com\/time-machines-accidentally-ahead-of-the-investor-curve-with-the-ebel-sport-chronograph-el-primero-watch\/"
+        "source" : "Time and Tide",
+        "title" : "Chanel &#038; F.P.Journe acquire 95% stake in Ebel in US$66.5M deal",
+        "url" : "https:\/\/timeandtidewatches.com\/chanel-f-p-journe-acquire-95-stake-in-ebel-in-us66-5m-deal-friday-wind-down\/"
       }
     },
     {
@@ -1298,13 +1296,13 @@
       ],
       "id" : "f-p-journe",
       "mentions" : 6,
-      "previousSentiment" : 0.18116429730318478,
+      "previousSentiment" : 0.19033880525454872,
       "scoredMentions" : 5,
       "sentiment" : 0.19033880525454877,
       "topArticle" : {
-        "source" : "Hodinkee",
-        "title" : "The Business of Watches Podcast: The Most Important Watch Business News Of 2026",
-        "url" : "https:\/\/www.hodinkee.com\/articles\/the-most-important-watch-business-news-of-2026"
+        "source" : "Watches by SJX",
+        "title" : "Simon Brette Headlines TimeForArt Charity Auction",
+        "url" : "https:\/\/watchesbysjx.com\/2026\/12\/simon-brette-headlines-timeforart-charity-auction.html"
       }
     },
     {
@@ -1322,7 +1320,7 @@
       ],
       "contributors" : [
         {
-          "count" : 8,
+          "count" : 5,
           "source" : "r\/MicrobrandWatches"
         },
         {
@@ -1335,6 +1333,10 @@
         },
         {
           "count" : 1,
+          "source" : "WatchForum.com"
+        },
+        {
+          "count" : 1,
           "source" : "WatchUSeek"
         },
         {
@@ -1343,10 +1345,10 @@
         }
       ],
       "id" : "farer",
-      "mentions" : 18,
-      "previousSentiment" : 0.588041324046906,
-      "scoredMentions" : 14,
-      "sentiment" : 0.41511210552323613,
+      "mentions" : 16,
+      "previousSentiment" : 0.4151121055232361,
+      "scoredMentions" : 11,
+      "sentiment" : 0.4888808285348455,
       "topArticle" : {
         "source" : "Time and Tide",
         "title" : "Farer has officially launched at the Time+Tide New York Studio, these are Meighan's top 3…",
@@ -1390,18 +1392,15 @@
         },
         {
           "count" : 1,
-          "source" : "r\/Longines"
-        },
-        {
-          "count" : 1,
           "source" : "r\/WatchesCirclejerk"
         }
       ],
       "id" : "fears",
       "label" : "Fears",
-      "mentions" : 6,
-      "scoredMentions" : 5,
-      "sentiment" : 0.16070756123483174,
+      "mentions" : 5,
+      "previousSentiment" : 0.16070756123483174,
+      "scoredMentions" : 4,
+      "sentiment" : 0.34916934606954453,
       "topArticle" : {
         "source" : "Fratello",
         "title" : "Ben's Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
@@ -1410,6 +1409,16 @@
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Monochrome",
+          "title" : "Introducing – The New Space Rock Editions of the Formex Essence 41 &#038; Essence Leggera",
+          "url" : "https:\/\/monochrome-watches.com\/introducing-formex-essence-leggera-41-space-rock-muonionalusta-meteorite-sellita-sw-200-power-plus-cosc-chronometer-specs-price\/"
+        },
+        {
+          "source" : "Time and Tide",
+          "title" : "Formex launches new Space Rock versions of its popular Essence and Leggera watches",
+          "url" : "https:\/\/timeandtidewatches.com\/formex-space-essence-and-leggera-introducing\/"
+        },
         {
           "source" : "aBlogtoWatch",
           "title" : "The SUPERLATIVE Podcast: Redefining Value In Swiss Watchmaking With Raphael Granito Of Formex",
@@ -1439,16 +1448,6 @@
           "source" : "aBlogtoWatch",
           "title" : "New Release: Formex Essence 41 And Essence Leggera 41 Space Rock Watches",
           "url" : "https:\/\/www.ablogtowatch.com\/new-release-formex-essence-41-and-essence-leggera-41-space-rock-watches\/"
-        },
-        {
-          "source" : "Worn & Wound",
-          "title" : "Formex Introduces a New Version of the Essence Space Rock",
-          "url" : "https:\/\/wornandwound.com\/formex-introduces-a-new-version-of-the-essence-space-rock\/"
-        },
-        {
-          "source" : "Time and Tide",
-          "title" : "New releases from Parmigiani Fleurier, Formex, Armin Strom, and more",
-          "url" : "https:\/\/timeandtidewatches.com\/parmigiani-fluerier-formex-armin-strom-last-week-in-watches\/"
         }
       ],
       "contributors" : [
@@ -1479,18 +1478,23 @@
       ],
       "id" : "formex",
       "label" : "Formex",
-      "mentions" : 19,
-      "previousSentiment" : 0.3443802712609484,
+      "mentions" : 18,
+      "previousSentiment" : 0.4310243085451423,
       "scoredMentions" : 15,
-      "sentiment" : 0.4310243085451424,
+      "sentiment" : 0.43102430309690526,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "The SUPERLATIVE Podcast: Redefining Value In Swiss Watchmaking With Raphael Granito Of Formex",
-        "url" : "https:\/\/www.ablogtowatch.com\/the-superlative-podcast-redefining-value-in-swiss-watchmaking-with-raphael-granito-of-formex\/"
+        "source" : "Time and Tide",
+        "title" : "Formex launches new Space Rock versions of its popular Essence and Leggera watches",
+        "url" : "https:\/\/timeandtidewatches.com\/formex-space-essence-and-leggera-introducing\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Monochrome",
+          "title" : "Hands-on – The Franck Muller Vanguard Revolution 3 Skeleton, The Descendant of a Watch That Once Was Revolutionary",
+          "url" : "https:\/\/monochrome-watches.com\/review-franck-muller-vanguard-revolution-3-skeleton-the-descendant-of-a-watch-that-once-was-revolutionary\/"
+        },
         {
           "source" : "aBlogtoWatch",
           "title" : "Hands-On: CVSTOS Challenge Purity Sapphire Watches Pair Vibrant Colors With Transparent Cases",
@@ -1523,6 +1527,10 @@
         },
         {
           "count" : 1,
+          "source" : "Monochrome"
+        },
+        {
+          "count" : 1,
           "source" : "Watches by SJX"
         },
         {
@@ -1532,13 +1540,14 @@
       ],
       "id" : "franck-muller",
       "label" : "Franck Muller",
-      "mentions" : 8,
-      "scoredMentions" : 7,
-      "sentiment" : 0.16547852691129908,
+      "mentions" : 9,
+      "previousSentiment" : 0.16547852691129908,
+      "scoredMentions" : 8,
+      "sentiment" : 0.2083418559050187,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "Hands-On: CVSTOS Challenge Purity Sapphire Watches Pair Vibrant Colors With Transparent Cases",
-        "url" : "https:\/\/www.ablogtowatch.com\/hands-on-cvstos-challenge-purity-sapphire-watches-pair-vibrant-colors-with-transparent-cases\/"
+        "source" : "Monochrome",
+        "title" : "Hands-on – The Franck Muller Vanguard Revolution 3 Skeleton, The Descendant of a Watch That Once Was Revolutionary",
+        "url" : "https:\/\/monochrome-watches.com\/review-franck-muller-vanguard-revolution-3-skeleton-the-descendant-of-a-watch-that-once-was-revolutionary\/"
       }
     },
     {
@@ -1589,9 +1598,9 @@
       "scoredMentions" : 4,
       "sentiment" : 0.26204885918386284,
       "topArticle" : {
-        "source" : "Worn & Wound",
-        "title" : "Furlan Marri Introduces the Community Design Lab, a Launch Designed by the Enthusiast Community",
-        "url" : "https:\/\/wornandwound.com\/furlan-marri-introduces-the-community-design-lab-a-launch-designed-by-the-enthusiast-community\/"
+        "source" : "Time and Tide",
+        "title" : "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
+        "url" : "https:\/\/timeandtidewatches.com\/furlan-marri-community-design-lab-introducing\/"
       }
     },
     {
@@ -1639,7 +1648,7 @@
       ],
       "contributors" : [
         {
-          "count" : 78,
+          "count" : 68,
           "source" : "r\/gshock"
         },
         {
@@ -1664,10 +1673,10 @@
         }
       ],
       "id" : "g-shock",
-      "mentions" : 133,
-      "previousSentiment" : 0.2179337816923856,
-      "scoredMentions" : 78,
-      "sentiment" : 0.2741505366254072,
+      "mentions" : 123,
+      "previousSentiment" : 0.2741505366254072,
+      "scoredMentions" : 74,
+      "sentiment" : 0.2396414286367192,
       "topArticle" : {
         "source" : "Fratello",
         "title" : "My First G-Shock: Bodysurfing At Bondi With The G-5600UE-1",
@@ -1697,10 +1706,6 @@
         },
         {
           "count" : 1,
-          "source" : "Hodinkee"
-        },
-        {
-          "count" : 1,
           "source" : "Time and Tide"
         },
         {
@@ -1709,14 +1714,14 @@
         }
       ],
       "id" : "girard-perregaux",
-      "mentions" : 9,
+      "mentions" : 8,
       "previousSentiment" : 0.2220321007999777,
-      "scoredMentions" : 5,
-      "sentiment" : 0.22203210079997776,
+      "scoredMentions" : 4,
+      "sentiment" : 0.24257038696147498,
       "topArticle" : {
-        "source" : "Watches by SJX",
-        "title" : "Shaping the Tourbillon: Ernest Guinand",
-        "url" : "https:\/\/watchesbysjx.com\/2026\/11\/historical-tourbillon-constructors-ernest-guinand.html"
+        "source" : "Time and Tide",
+        "title" : "New releases from Girard-Perregaux, Laurent Ferrier, Vacheron Constantin and more",
+        "url" : "https:\/\/timeandtidewatches.com\/girard-perregaux-laurent-ferrier-vacheron-constantin-last-week-in-watches\/"
       }
     },
     {
@@ -1769,13 +1774,18 @@
       "scoredMentions" : 6,
       "sentiment" : 0.1671407918360084,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "Glashütte Original Dazzles With Its New Senator Aventurine Watches Inspired By Early Twentieth-Century Design",
-        "url" : "https:\/\/www.ablogtowatch.com\/glashutte-original-releases-senator-aventurine-watches-inspired-by-art-deco-and-art-nouveau\/"
+        "source" : "Time and Tide",
+        "title" : "What makes the new Glashütte Original Seventies collection a strong integrated bracelet contender?",
+        "url" : "https:\/\/timeandtidewatches.com\/new-glashutte-original-vintage-seventies-collection-hands-on\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Fratello",
+          "title" : "Hands-On: The Grand Seiko Spring Drive U.F.A. \"Lake Suwa\" SLGB013 And SLGB015",
+          "url" : "https:\/\/www.fratellowatches.com\/grand-seiko-slgb013-and-slgb015-lake-suwa-u-f-a-watches\/"
+        },
         {
           "source" : "Time and Tide",
           "title" : "Hublot's next big move, Grand Seiko's design secrets, and Serica's unexpected partnership",
@@ -1805,16 +1815,11 @@
           "source" : "Time and Tide",
           "title" : "Is the Grand Seiko SLGH031 White Birch the new king of the catalogue?",
           "url" : "https:\/\/timeandtidewatches.com\/grand-seiko-slgh031-white-birch-hands-on\/"
-        },
-        {
-          "source" : "Fratello",
-          "title" : "Hands-On: The Grand Seiko Spring Drive U.F.A. \"Lake Suwa\" SLGB013 And SLGB015",
-          "url" : "https:\/\/www.fratellowatches.com\/grand-seiko-slgb013-and-slgb015-lake-suwa-u-f-a-watches\/"
         }
       ],
       "contributors" : [
         {
-          "count" : 12,
+          "count" : 11,
           "source" : "r\/Watches"
         },
         {
@@ -1822,35 +1827,40 @@
           "source" : "r\/JapaneseWatches"
         },
         {
-          "count" : 9,
-          "source" : "r\/gshock"
+          "count" : 7,
+          "source" : "r\/Seiko"
         },
         {
-          "count" : 8,
-          "source" : "r\/Seiko"
+          "count" : 7,
+          "source" : "r\/gshock"
         },
         {
           "count" : 5,
           "source" : "r\/WatchesCirclejerk"
         },
         {
-          "count" : 3,
+          "count" : 4,
           "source" : "WatchUSeek"
         }
       ],
       "id" : "grand-seiko",
-      "mentions" : 65,
-      "previousSentiment" : 0.2981731643189307,
-      "scoredMentions" : 47,
-      "sentiment" : 0.3086621290860936,
+      "mentions" : 59,
+      "previousSentiment" : 0.30866212908609364,
+      "scoredMentions" : 42,
+      "sentiment" : 0.3050297676157784,
       "topArticle" : {
-        "source" : "Worn & Wound",
-        "title" : "The Time To Drive Festival Combined a Watch Fair With Car Show While Flipping the Script on Both",
-        "url" : "https:\/\/wornandwound.com\/the-time-to-drive-festival-combined-a-watch-fair-with-car-show-while-flipping-the-script-on-both\/"
+        "source" : "Fratello",
+        "title" : "Hands-On: The Grand Seiko Spring Drive U.F.A. \"Lake Suwa\" SLGB013 And SLGB015",
+        "url" : "https:\/\/www.fratellowatches.com\/grand-seiko-slgb013-and-slgb015-lake-suwa-u-f-a-watches\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "aBlogtoWatch",
+          "title" : "The H. Moser &#038; Cie. Pioneer Tourbillon Arctic Fizz Is A Sporty Expression Of High-End Watchmaking",
+          "url" : "https:\/\/www.ablogtowatch.com\/the-h-moser-cie-pioneer-tourbillon-arctic-fizz-is-a-sporty-expression-of-high-end-watchmaking\/"
+        },
         {
           "source" : "Time and Tide",
           "title" : "H. Moser &#038; Cie. debuts its first limited edition with NFL superstar Saquon Barkley",
@@ -1874,6 +1884,10 @@
       ],
       "contributors" : [
         {
+          "count" : 2,
+          "source" : "aBlogtoWatch"
+        },
+        {
           "count" : 1,
           "source" : "Fratello"
         },
@@ -1887,10 +1901,6 @@
         },
         {
           "count" : 1,
-          "source" : "aBlogtoWatch"
-        },
-        {
-          "count" : 1,
           "source" : "r\/MicrobrandWatches"
         },
         {
@@ -1899,14 +1909,14 @@
         }
       ],
       "id" : "h-moser",
-      "mentions" : 6,
+      "mentions" : 7,
       "previousSentiment" : 0.04335236192315813,
-      "scoredMentions" : 5,
-      "sentiment" : 0.04335236192315813,
+      "scoredMentions" : 6,
+      "sentiment" : 0.10376582377751664,
       "topArticle" : {
         "source" : "aBlogtoWatch",
-        "title" : "Hands-On: H. Moser Pioneer Cylindrical Tourbillon Skeleton Aventurine Saquon Barkley Edition",
-        "url" : "https:\/\/www.ablogtowatch.com\/hands-on-h-moser-pioneer-cylindrical-tourbillon-skeleton-aventurine-saquon-barkley-edition\/"
+        "title" : "The H. Moser &#038; Cie. Pioneer Tourbillon Arctic Fizz Is A Sporty Expression Of High-End Watchmaking",
+        "url" : "https:\/\/www.ablogtowatch.com\/the-h-moser-cie-pioneer-tourbillon-arctic-fizz-is-a-sporty-expression-of-high-end-watchmaking\/"
       }
     },
     {
@@ -1925,12 +1935,22 @@
       ],
       "id" : "halios",
       "mentions" : 7,
-      "previousSentiment" : -0.014364805519580831,
+      "previousSentiment" : 0.018076395860314374,
       "scoredMentions" : 4,
       "sentiment" : 0.018076395860314377
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Worn & Wound",
+          "title" : "eBay Finds: An Affordable Vintage Hamilton, a Great Longines, and Three(!) Great Seikos",
+          "url" : "https:\/\/wornandwound.com\/ebay-finds-an-affordable-vintage-hamilton-a-great-longines-and-three-great-seikos\/"
+        },
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Time and Tide",
           "title" : "Hamilton’s Khaki Field Mechanical gives Modern Warfare 4 a suitably hardcore tribute",
@@ -1959,11 +1979,11 @@
       ],
       "contributors" : [
         {
-          "count" : 13,
+          "count" : 12,
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 10,
+          "count" : 9,
           "source" : "r\/Watches"
         },
         {
@@ -1971,27 +1991,27 @@
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 4,
-          "source" : "r\/MicrobrandWatches"
-        },
-        {
           "count" : 3,
           "source" : "Time and Tide"
         },
         {
-          "count" : 2,
-          "source" : "The Watch Forum"
+          "count" : 3,
+          "source" : "WatchUSeek"
+        },
+        {
+          "count" : 3,
+          "source" : "Worn & Wound"
         }
       ],
       "id" : "hamilton",
-      "mentions" : 49,
-      "previousSentiment" : 0.3806561245137773,
-      "scoredMentions" : 35,
-      "sentiment" : 0.40074953190521473,
+      "mentions" : 45,
+      "previousSentiment" : 0.4007495319052147,
+      "scoredMentions" : 30,
+      "sentiment" : 0.451594624885209,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "New releases from Patek Philippe, Nomos, Dennison and more",
-        "url" : "https:\/\/timeandtidewatches.com\/patek-philippe-nomos-dennison-last-week-in-watches\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
@@ -2041,7 +2061,7 @@
       "id" : "hanhart",
       "label" : "Hanhart",
       "mentions" : 10,
-      "previousSentiment" : 0.4465961440739532,
+      "previousSentiment" : 0.47517610574087926,
       "scoredMentions" : 7,
       "sentiment" : 0.4751761057408793,
       "topArticle" : {
@@ -2066,7 +2086,6 @@
       ],
       "id" : "hermes",
       "mentions" : 2,
-      "previousSentiment" : 0.3222500737259786,
       "scoredMentions" : 2,
       "topArticle" : {
         "source" : "Time and Tide",
@@ -2137,21 +2156,17 @@
         {
           "count" : 1,
           "source" : "Watches by SJX"
-        },
-        {
-          "count" : 1,
-          "source" : "r\/horology"
         }
       ],
       "id" : "hublot",
-      "mentions" : 16,
-      "previousSentiment" : 0.13438113168786187,
+      "mentions" : 15,
+      "previousSentiment" : 0.13429006910201152,
       "scoredMentions" : 10,
       "sentiment" : 0.13429006910201152,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "aBlogtoWatch Weeky Podcast #244: A New Era For Hublot, AP's Royal Oak Jewelry Collection, And IWC's Ingenieur Revival",
-        "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weeky-podcast-244-a-new-era-for-hublot-aps-royal-oak-jewelry-collection-and-iwcs-ingenieur-revival\/"
+        "source" : "Time and Tide",
+        "title" : "Hublot's next big move, Grand Seiko's design secrets, and Serica's unexpected partnership",
+        "url" : "https:\/\/timeandtidewatches.com\/serica-peugeot-partnership-friday-wind-down\/"
       }
     },
     {
@@ -2184,7 +2199,7 @@
       ],
       "contributors" : [
         {
-          "count" : 6,
+          "count" : 7,
           "source" : "WatchUSeek"
         },
         {
@@ -2209,18 +2224,23 @@
         }
       ],
       "id" : "iwc",
-      "mentions" : 24,
-      "previousSentiment" : 0.20827656730483288,
-      "scoredMentions" : 21,
-      "sentiment" : 0.2366905494675439,
+      "mentions" : 25,
+      "previousSentiment" : 0.23669054946754392,
+      "scoredMentions" : 22,
+      "sentiment" : 0.2529243618696801,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "aBlogtoWatch Weeky Podcast #244: A New Era For Hublot, AP's Royal Oak Jewelry Collection, And IWC's Ingenieur Revival",
-        "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weeky-podcast-244-a-new-era-for-hublot-aps-royal-oak-jewelry-collection-and-iwcs-ingenieur-revival\/"
+        "source" : "Worn & Wound",
+        "title" : "Hands-On: the Bremont Supermarine 500 Full Ceramic \"Deep Blue\"",
+        "url" : "https:\/\/wornandwound.com\/review\/hands-on-the-bremont-supermarine-500-full-ceramic-deep-blue\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Time and Tide",
           "title" : "New releases from Jaeger-LeCoultre, Anoma, Holthinrichs and more",
@@ -2249,7 +2269,7 @@
       ],
       "contributors" : [
         {
-          "count" : 9,
+          "count" : 7,
           "source" : "r\/vintagewatches"
         },
         {
@@ -2274,18 +2294,23 @@
         }
       ],
       "id" : "jaeger-lecoultre",
-      "mentions" : 30,
-      "previousSentiment" : 0.367600189305817,
-      "scoredMentions" : 19,
-      "sentiment" : 0.35148677884685364,
+      "mentions" : 28,
+      "previousSentiment" : 0.35148677884685353,
+      "scoredMentions" : 17,
+      "sentiment" : 0.34985116717271947,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "The Jaeger-LeCoultre Master Control Chronometre Perpetual Calendar shows what JLC does best",
-        "url" : "https:\/\/timeandtidewatches.com\/jaeger-lecoultre-master-control-perpetual-calendar-hands-on\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Monochrome",
+          "title" : "Introducing – ‘Tis the Season to Be Jolly with the New Konstantin Chaykin Santa 2027 Wristmon",
+          "url" : "https:\/\/monochrome-watches.com\/introducing-konstantin-chaykin-santa-2027-wristmon-limited-edition-christmas-independent-watchmaking-specs\/"
+        },
         {
           "source" : "aBlogtoWatch",
           "title" : "Hands-On: The Space-Tested Konstantin Chaykin SC02C Chronograph Made For Russian Cosmonauts",
@@ -2300,11 +2325,6 @@
           "source" : "aBlogtoWatch",
           "title" : "aBlogtoWatch Weekly Podcast #251: Chaykin Goes To Space, UNIMATIC’s Quartz Debate &#038; How The Internet Ruined Watch Buying",
           "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weekly-podcast-251-chaykin-goes-to-space-unimatics-quartz-debate-how-the-internet-ruined-watch-buying\/"
-        },
-        {
-          "source" : "Monochrome",
-          "title" : "Introducing – ‘Tis the Season to Be Jolly with the New Konstantin Chaykin Santa 2027 Wristmon",
-          "url" : "https:\/\/monochrome-watches.com\/introducing-konstantin-chaykin-santa-2027-wristmon-limited-edition-christmas-independent-watchmaking-specs\/"
         }
       ],
       "contributors" : [
@@ -2322,27 +2342,33 @@
         },
         {
           "count" : 1,
-          "source" : "WatchForum.com"
-        },
-        {
-          "count" : 1,
           "source" : "r\/MicrobrandWatches"
         }
       ],
       "id" : "konstantin-chaykin",
       "label" : "Konstantin Chaykin",
-      "mentions" : 6,
+      "mentions" : 5,
       "previousSentiment" : 0.3430610566908495,
-      "scoredMentions" : 6,
-      "sentiment" : 0.34306105669084935,
+      "scoredMentions" : 5,
+      "sentiment" : 0.3259686060263961,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "Hands-On: The Space-Tested Konstantin Chaykin SC02C Chronograph Made For Russian Cosmonauts",
-        "url" : "https:\/\/www.ablogtowatch.com\/konstantin-chaykin-sc02c-chronograph-russian-spacewalk-cosmonaut-watch-hands-on\/"
+        "source" : "Monochrome",
+        "title" : "Introducing – ‘Tis the Season to Be Jolly with the New Konstantin Chaykin Santa 2027 Wristmon",
+        "url" : "https:\/\/monochrome-watches.com\/introducing-konstantin-chaykin-santa-2027-wristmon-limited-edition-christmas-independent-watchmaking-specs\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Worn & Wound",
+          "title" : "eBay Finds: An Affordable Vintage Hamilton, a Great Longines, and Three(!) Great Seikos",
+          "url" : "https:\/\/wornandwound.com\/ebay-finds-an-affordable-vintage-hamilton-a-great-longines-and-three-great-seikos\/"
+        },
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Monochrome",
           "title" : "First Look – The New, Lightweight Longines Conquest Chrono Ski Edition 2027",
@@ -2372,28 +2398,23 @@
           "source" : "Hodinkee",
           "title" : "The Business of Watches Podcast: The Most Important Watch Business News Of 2026",
           "url" : "https:\/\/www.hodinkee.com\/articles\/the-most-important-watch-business-news-of-2026"
-        },
-        {
-          "source" : "Fratello",
-          "title" : "Sunday Morning Showdown: Longines Conquest Chrono Ski Edition 2027 Vs. Gallet Multichron Pilot",
-          "url" : "https:\/\/www.fratellowatches.com\/sunday-morning-showdown-longines-conquest-chrono-ski-edition-2027-vs-gallet-multichron-pilot\/"
         }
       ],
       "contributors" : [
         {
-          "count" : 25,
-          "source" : "r\/Watches"
-        },
-        {
           "count" : 24,
           "source" : "r\/Longines"
+        },
+        {
+          "count" : 21,
+          "source" : "r\/Watches"
         },
         {
           "count" : 9,
           "source" : "r\/MicrobrandWatches"
         },
         {
-          "count" : 7,
+          "count" : 6,
           "source" : "r\/vintagewatches"
         },
         {
@@ -2406,14 +2427,14 @@
         }
       ],
       "id" : "longines",
-      "mentions" : 103,
-      "previousSentiment" : 0.1823419079801815,
-      "scoredMentions" : 66,
-      "sentiment" : 0.2018203049917592,
+      "mentions" : 97,
+      "previousSentiment" : 0.2018203049917592,
+      "scoredMentions" : 63,
+      "sentiment" : 0.22143600683548442,
       "topArticle" : {
-        "source" : "Monochrome",
-        "title" : "First Look – The New, Lightweight Longines Conquest Chrono Ski Edition 2027",
-        "url" : "https:\/\/monochrome-watches.com\/longines-conquest-chrono-ski-edition-2027-titanium-carbon-snowflake-dial-review-price\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
@@ -2524,13 +2545,13 @@
         },
         {
           "count" : 1,
-          "source" : "aBlogtoWatch"
+          "source" : "WatchForum.com"
         }
       ],
       "id" : "louis-vuitton",
       "label" : "Louis Vuitton",
-      "mentions" : 9,
-      "previousSentiment" : 0.2771689444252599,
+      "mentions" : 10,
+      "previousSentiment" : 0.27716890841412034,
       "scoredMentions" : 9,
       "sentiment" : 0.2771689084141204,
       "topArticle" : {
@@ -2541,6 +2562,11 @@
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Monochrome",
           "title" : "Introducing – The New Mido Commander 1959 with a Textured Salmon-Pink Dial",
@@ -2558,7 +2584,7 @@
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 4,
+          "count" : 3,
           "source" : "r\/Watches"
         },
         {
@@ -2571,23 +2597,23 @@
         },
         {
           "count" : 1,
-          "source" : "Monochrome"
+          "source" : "Hodinkee"
         },
         {
           "count" : 1,
-          "source" : "Time and Tide"
+          "source" : "Monochrome"
         }
       ],
       "id" : "mido",
       "label" : "Mido",
-      "mentions" : 16,
-      "previousSentiment" : 0.20555434591020458,
-      "scoredMentions" : 11,
-      "sentiment" : 0.15921798167411574,
+      "mentions" : 18,
+      "previousSentiment" : 0.15921798167411577,
+      "scoredMentions" : 12,
+      "sentiment" : 0.21353429003059862,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "Mido brings COSC certification to the Multifort TV Big Date with its new Multifort TV Big Date Chronometer",
-        "url" : "https:\/\/timeandtidewatches.com\/mido-multifort-tv-chronometer-introducing\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
@@ -2661,9 +2687,9 @@
       ],
       "id" : "ming",
       "mentions" : 14,
-      "previousSentiment" : 0.29622472369622965,
+      "previousSentiment" : 0.28021887031432524,
       "scoredMentions" : 13,
-      "sentiment" : 0.28021887031432524,
+      "sentiment" : 0.2802188703143253,
       "topArticle" : {
         "source" : "Fratello",
         "title" : "Mike’s Best Watches Of 2026: Featuring Ming, Synchron, Formex, And Armin Strom",
@@ -2698,9 +2724,9 @@
       ],
       "id" : "monta",
       "mentions" : 15,
-      "previousSentiment" : 0.14739046736620368,
+      "previousSentiment" : 0.3693233502559365,
       "scoredMentions" : 7,
-      "sentiment" : 0.3693233502559364,
+      "sentiment" : 0.33061554387877023,
       "topArticle" : {
         "source" : "aBlogtoWatch",
         "title" : "MONTA Celebrates 10 Years Of Refinement With Two Neuchâtel X Limited Editions",
@@ -2714,15 +2740,25 @@
       "contributors" : [
         {
           "count" : 1,
-          "source" : "r\/Watches"
+          "source" : "Monochrome"
         }
       ],
       "id" : "montblanc",
       "mentions" : 1,
-      "scoredMentions" : 1
+      "scoredMentions" : 1,
+      "topArticle" : {
+        "source" : "Monochrome",
+        "title" : "Video – Minerva's CEO on the New ExoTourbillon Models",
+        "url" : "https:\/\/monochrome-watches.com\/minerva-ceo-laurent-lecamp-on-the-new-exotourbillon-models-video-in-depth\/"
+      }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Worn & Wound",
+          "title" : "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
+          "url" : "https:\/\/wornandwound.com\/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more\/"
+        },
         {
           "source" : "Worn & Wound",
           "title" : "The Movado Heritage Gift Guide to Surprise the Horological History Buff in Your Life",
@@ -2742,16 +2778,11 @@
           "source" : "aBlogtoWatch",
           "title" : "The Movado Archives Exhibition At HSNY Celebrates 145 Years Of Watchmaking And Innovation",
           "url" : "https:\/\/www.ablogtowatch.com\/the-movado-archives-exhibition-at-hsny-celebrates-145-years-of-watchmaking-and-innovation\/"
-        },
-        {
-          "source" : "Worn & Wound",
-          "title" : "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
-          "url" : "https:\/\/wornandwound.com\/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more\/"
         }
       ],
       "contributors" : [
         {
-          "count" : 5,
+          "count" : 4,
           "source" : "r\/Watches"
         },
         {
@@ -2768,23 +2799,19 @@
         },
         {
           "count" : 1,
-          "source" : "Omega Forums"
-        },
-        {
-          "count" : 1,
           "source" : "r\/vintagewatches"
         }
       ],
       "id" : "movado",
       "label" : "Movado",
-      "mentions" : 14,
-      "previousSentiment" : 0.39128556665932496,
-      "scoredMentions" : 9,
-      "sentiment" : 0.40176537153182756,
+      "mentions" : 12,
+      "previousSentiment" : 0.4017653715318277,
+      "scoredMentions" : 8,
+      "sentiment" : 0.36479530807905824,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "Movado’s Efraim and Margot Grinberg on 145 years of heritage, an Einstein letter and the Museum watch’s next chapter",
-        "url" : "https:\/\/timeandtidewatches.com\/movado-ceo-interview-video\/"
+        "source" : "Worn & Wound",
+        "title" : "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
+        "url" : "https:\/\/wornandwound.com\/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more\/"
       }
     },
     {
@@ -2828,13 +2855,13 @@
       ],
       "id" : "nomos",
       "mentions" : 9,
-      "previousSentiment" : 0.0864931290550157,
+      "previousSentiment" : 0.3038827228373183,
       "scoredMentions" : 7,
       "sentiment" : 0.3038827228373182,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "New releases from Patek Philippe, Nomos, Dennison and more",
-        "url" : "https:\/\/timeandtidewatches.com\/patek-philippe-nomos-dennison-last-week-in-watches\/"
+        "source" : "aBlogtoWatch",
+        "title" : "NOMOS Metro Date Power Reserve Ice Blue Watch Debuts With New In-House Movement",
+        "url" : "https:\/\/www.ablogtowatch.com\/nomos-metro-date-power-reserve-ice-blue-watch-debuts-with-new-in-house-movement\/"
       }
     },
     {
@@ -2882,20 +2909,20 @@
       ],
       "contributors" : [
         {
-          "count" : 92,
+          "count" : 90,
           "source" : "Omega Forums"
         },
         {
-          "count" : 36,
+          "count" : 35,
           "source" : "r\/Watches"
-        },
-        {
-          "count" : 25,
-          "source" : "r\/vintagewatches"
         },
         {
           "count" : 22,
           "source" : "WatchUSeek"
+        },
+        {
+          "count" : 20,
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 8,
@@ -2907,18 +2934,23 @@
         }
       ],
       "id" : "omega",
-      "mentions" : 233,
-      "previousSentiment" : 0.1916021124823547,
-      "scoredMentions" : 175,
-      "sentiment" : 0.19634601548895286,
+      "mentions" : 220,
+      "previousSentiment" : 0.1963460154889529,
+      "scoredMentions" : 165,
+      "sentiment" : 0.17656971250774792,
       "topArticle" : {
         "source" : "Fratello",
-        "title" : "Event Invitation: Join Us For An OMEGA × Fratello Evening On December 15",
-        "url" : "https:\/\/www.fratellowatches.com\/event-invitation-join-us-for-an-omega-x-fratello-evening-on-december-15\/"
+        "title" : "Omega Brings Back The Extract From The Archives Service",
+        "url" : "https:\/\/www.fratellowatches.com\/omega-brings-back-the-extract-from-the-archives-service\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Fratello",
+          "title" : "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding",
+          "url" : "https:\/\/www.fratellowatches.com\/scattered-clouds-introducing-the-orient-star-m45-f8-mechanical-moon-phase-hand-winding\/"
+        },
         {
           "source" : "Fratello",
           "title" : "Ben's Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
@@ -2933,16 +2965,11 @@
           "source" : "Watches by SJX",
           "title" : "Orient Star Fuses Poetry and Technology for Latest M45 F8 Moon Phase",
           "url" : "https:\/\/watchesbysjx.com\/2026\/12\/orient-star-m45-f8-moon-phase-re-bw0008b.html"
-        },
-        {
-          "source" : "Fratello",
-          "title" : "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding",
-          "url" : "https:\/\/www.fratellowatches.com\/scattered-clouds-introducing-the-orient-star-m45-f8-mechanical-moon-phase-hand-winding\/"
         }
       ],
       "contributors" : [
         {
-          "count" : 15,
+          "count" : 14,
           "source" : "r\/Watches"
         },
         {
@@ -2963,18 +2990,18 @@
         },
         {
           "count" : 2,
-          "source" : "WatchForum.com"
+          "source" : "WatchUSeek"
         }
       ],
       "id" : "orient",
-      "mentions" : 48,
-      "previousSentiment" : 0.2676186057531885,
-      "scoredMentions" : 29,
-      "sentiment" : 0.2706048552944742,
+      "mentions" : 46,
+      "previousSentiment" : 0.2706048552944742,
+      "scoredMentions" : 27,
+      "sentiment" : 0.3402179520708681,
       "topArticle" : {
         "source" : "Fratello",
-        "title" : "Ben's Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
-        "url" : "https:\/\/www.fratellowatches.com\/bens-best-watches-of-2026-featuring-fears-orient-star-patek-philippe-and-more\/"
+        "title" : "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding",
+        "url" : "https:\/\/www.fratellowatches.com\/scattered-clouds-introducing-the-orient-star-m45-f8-mechanical-moon-phase-hand-winding\/"
       }
     },
     {
@@ -2992,7 +3019,7 @@
       ],
       "contributors" : [
         {
-          "count" : 7,
+          "count" : 6,
           "source" : "r\/Watches"
         },
         {
@@ -3008,23 +3035,19 @@
           "source" : "Worn & Wound"
         },
         {
-          "count" : 2,
-          "source" : "r\/rolex"
-        },
-        {
           "count" : 1,
-          "source" : "r\/MicrobrandWatches"
+          "source" : "r\/rolex"
         }
       ],
       "id" : "oris",
-      "mentions" : 21,
-      "previousSentiment" : 0.3799277950575807,
-      "scoredMentions" : 17,
-      "sentiment" : 0.39926745020646376,
+      "mentions" : 17,
+      "previousSentiment" : 0.39926745020646387,
+      "scoredMentions" : 13,
+      "sentiment" : 0.47945858069514996,
       "topArticle" : {
         "source" : "Worn & Wound",
-        "title" : "The Time To Drive Festival Combined a Watch Fair With Car Show While Flipping the Script on Both",
-        "url" : "https:\/\/wornandwound.com\/the-time-to-drive-festival-combined-a-watch-fair-with-car-show-while-flipping-the-script-on-both\/"
+        "title" : "Oris Introduces the Doraemon Big Crown Pointer Date",
+        "url" : "https:\/\/wornandwound.com\/oris-introduces-the-doraemon-big-crown-pointer-date\/"
       }
     },
     {
@@ -3087,18 +3110,23 @@
         }
       ],
       "id" : "panerai",
-      "mentions" : 20,
-      "previousSentiment" : 0.14738394299356727,
-      "scoredMentions" : 17,
-      "sentiment" : 0.12423400909429523,
+      "mentions" : 19,
+      "previousSentiment" : 0.12423400909429524,
+      "scoredMentions" : 16,
+      "sentiment" : 0.12176974718293637,
       "topArticle" : {
         "source" : "aBlogtoWatch",
-        "title" : "The Panerai Submersible Comes In Three 44mm Variations",
-        "url" : "https:\/\/www.ablogtowatch.com\/the-panerai-submersible-quarantaquattro-comes-in-three-44mm-variations\/"
+        "title" : "New Release: Panerai Submersible Marina Militare Destro PAM01757 Watch",
+        "url" : "https:\/\/www.ablogtowatch.com\/new-release-panerai-submersible-marina-militare-destro-pam01757-watch\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Worn & Wound",
+          "title" : "My Year in Watches: Watchmakers are Giving Themselves Permission to Have More Fun",
+          "url" : "https:\/\/wornandwound.com\/my-year-in-watches-watchmakers-are-giving-themselves-permission-to-have-more-fun\/"
+        },
         {
           "source" : "Fratello",
           "title" : "Ben's Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
@@ -3133,11 +3161,6 @@
           "source" : "Watches by SJX",
           "title" : "Sotheby's Brings \"The Human Touch\" to Zurich.",
           "url" : "https:\/\/watchesbysjx.com\/2026\/11\/sothebys-human-touch-exhibit-zurich.html"
-        },
-        {
-          "source" : "Worn & Wound",
-          "title" : "Highlights from a Weekend of Auctions in New York: Christie's and Phillips",
-          "url" : "https:\/\/wornandwound.com\/highlights-from-a-weekend-of-auctions-in-new-york-christies-and-phillips\/"
         }
       ],
       "contributors" : [
@@ -3155,26 +3178,26 @@
         },
         {
           "count" : 3,
-          "source" : "r\/Watches"
-        },
-        {
-          "count" : 3,
           "source" : "r\/rolex"
         },
         {
           "count" : 2,
           "source" : "WatchUSeek"
+        },
+        {
+          "count" : 2,
+          "source" : "r\/Watches"
         }
       ],
       "id" : "patek-philippe",
-      "mentions" : 30,
-      "previousSentiment" : 0.22621391347214237,
-      "scoredMentions" : 22,
-      "sentiment" : 0.2627334572920914,
+      "mentions" : 29,
+      "previousSentiment" : 0.26273345729209147,
+      "scoredMentions" : 21,
+      "sentiment" : 0.24410822529523143,
       "topArticle" : {
-        "source" : "Revolution",
-        "title" : "Patek Philippe Brings Geneva to Milan",
-        "url" : "https:\/\/revolutionwatch.com\/patek-philippe-brings-geneva-to-milan\/"
+        "source" : "Worn & Wound",
+        "title" : "My Year in Watches: Watchmakers are Giving Themselves Permission to Have More Fun",
+        "url" : "https:\/\/wornandwound.com\/my-year-in-watches-watchmakers-are-giving-themselves-permission-to-have-more-fun\/"
       }
     },
     {
@@ -3217,7 +3240,7 @@
       "id" : "piaget",
       "label" : "Piaget",
       "mentions" : 4,
-      "previousSentiment" : 0.3260151106840932,
+      "previousSentiment" : 0.32601506644627065,
       "scoredMentions" : 4,
       "sentiment" : 0.32601506644627076,
       "topArticle" : {
@@ -3229,14 +3252,14 @@
     {
       "contributingArticles" : [
         {
-          "source" : "Time and Tide",
-          "title" : "Cameron Green reveals the story behind his new Rado Captain Cook in island paradise",
-          "url" : "https:\/\/timeandtidewatches.com\/rado-captain-cook-cameron-green-events\/"
-        },
-        {
           "source" : "Monochrome",
           "title" : "First Look – The New Captain Cook Discover Collection, a Sleek Take on Rado's Icon",
           "url" : "https:\/\/monochrome-watches.com\/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price\/"
+        },
+        {
+          "source" : "Time and Tide",
+          "title" : "Cameron Green reveals the story behind his new Rado Captain Cook in island paradise",
+          "url" : "https:\/\/timeandtidewatches.com\/rado-captain-cook-cameron-green-events\/"
         }
       ],
       "contributors" : [
@@ -3269,18 +3292,18 @@
       "mentions" : 7,
       "previousSentiment" : 0.345251473032683,
       "scoredMentions" : 6,
-      "sentiment" : 0.34525147303268305,
+      "sentiment" : 0.3452514631761858,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "Cameron Green reveals the story behind his new Rado Captain Cook in island paradise",
-        "url" : "https:\/\/timeandtidewatches.com\/rado-captain-cook-cameron-green-events\/"
+        "source" : "Monochrome",
+        "title" : "First Look – The New Captain Cook Discover Collection, a Sleek Take on Rado's Icon",
+        "url" : "https:\/\/monochrome-watches.com\/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price\/"
       }
     },
     {
       "contributingArticles" : [
         {
           "source" : "Watches by SJX",
-          "title" : "Richard Mille's RM 63-1 Dizzy Hands Makes Punctuality Optional",
+          "title" : "Richard Mille's RM 63-01 Dizzy Hands Makes Punctuality Optional",
           "url" : "https:\/\/watchesbysjx.com\/2026\/12\/richard-mille-rm63-1-dizzy-hands.html"
         }
       ],
@@ -3300,12 +3323,12 @@
       ],
       "id" : "richard-mille",
       "mentions" : 3,
-      "previousSentiment" : 0.28115445393808186,
+      "previousSentiment" : 0.45030593858410917,
       "scoredMentions" : 3,
-      "sentiment" : 0.4503059385841091,
+      "sentiment" : 0.45585463896393774,
       "topArticle" : {
         "source" : "Watches by SJX",
-        "title" : "Richard Mille's RM 63-1 Dizzy Hands Makes Punctuality Optional",
+        "title" : "Richard Mille's RM 63-01 Dizzy Hands Makes Punctuality Optional",
         "url" : "https:\/\/watchesbysjx.com\/2026\/12\/richard-mille-rm63-1-dizzy-hands.html"
       }
     },
@@ -3354,11 +3377,11 @@
       ],
       "contributors" : [
         {
-          "count" : 196,
+          "count" : 171,
           "source" : "r\/rolex"
         },
         {
-          "count" : 30,
+          "count" : 25,
           "source" : "r\/Watches"
         },
         {
@@ -3367,22 +3390,22 @@
         },
         {
           "count" : 14,
-          "source" : "r\/vintagewatches"
+          "source" : "WatchUSeek"
         },
         {
           "count" : 13,
           "source" : "r\/WatchesCirclejerk"
         },
         {
-          "count" : 12,
-          "source" : "WatchUSeek"
+          "count" : 13,
+          "source" : "r\/vintagewatches"
         }
       ],
       "id" : "rolex",
-      "mentions" : 350,
-      "previousSentiment" : 0.12414156537121072,
-      "scoredMentions" : 227,
-      "sentiment" : 0.135085376519366,
+      "mentions" : 314,
+      "previousSentiment" : 0.135085376519366,
+      "scoredMentions" : 205,
+      "sentiment" : 0.12079320068704101,
       "topArticle" : {
         "source" : "Fratello",
         "title" : "RJ’s Best Watches Of 2026: Featuring Piaget, Chopard, Fleming, Rolex, And More",
@@ -3414,12 +3437,22 @@
       "id" : "san-martin",
       "label" : "San Martin",
       "mentions" : 25,
-      "previousSentiment" : 0.2939018412095028,
+      "previousSentiment" : 0.3060154561400412,
       "scoredMentions" : 10,
-      "sentiment" : 0.30601545614004133
+      "sentiment" : 0.2323452661260962
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Worn & Wound",
+          "title" : "eBay Finds: An Affordable Vintage Hamilton, a Great Longines, and Three(!) Great Seikos",
+          "url" : "https:\/\/wornandwound.com\/ebay-finds-an-affordable-vintage-hamilton-a-great-longines-and-three-great-seikos\/"
+        },
+        {
+          "source" : "aBlogtoWatch",
+          "title" : "Hands-On With 7 Incredible Concept Watches From Seiko's Power Design Project",
+          "url" : "https:\/\/www.ablogtowatch.com\/hands-on-with-7-incredible-concept-watches-from-seikos-power-design-project\/"
+        },
         {
           "source" : "aBlogtoWatch",
           "title" : "The Luminox Green Sea Turtle 0320 Series Watches Deliver Nature-Inspired Durability",
@@ -3449,29 +3482,19 @@
           "source" : "Time and Tide",
           "title" : "145 years of Seiko: A celebration of Japanese watchmaking on Sydney Harbour",
           "url" : "https:\/\/timeandtidewatches.com\/seiko-145th-anniversary-in-sydney-events\/"
-        },
-        {
-          "source" : "Time and Tide",
-          "title" : "Seiko 5 unveils a turquoise-dialled match set, making a great gift for you and someone else",
-          "url" : "https:\/\/timeandtidewatches.com\/seiko-5-hda001k-hdb014k-introducing\/"
-        },
-        {
-          "source" : "Time and Tide",
-          "title" : "Seiko celebrates 145 years with three of its greatest hits in Edo Purple",
-          "url" : "https:\/\/timeandtidewatches.com\/seiko-edo-purple-collection-video\/"
         }
       ],
       "contributors" : [
         {
-          "count" : 198,
+          "count" : 172,
           "source" : "r\/Seiko"
         },
         {
-          "count" : 79,
+          "count" : 78,
           "source" : "r\/JapaneseWatches"
         },
         {
-          "count" : 58,
+          "count" : 54,
           "source" : "r\/Watches"
         },
         {
@@ -3479,23 +3502,23 @@
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 22,
+          "count" : 20,
           "source" : "r\/vintagewatches"
         },
         {
-          "count" : 17,
+          "count" : 19,
           "source" : "WatchUSeek"
         }
       ],
       "id" : "seiko",
-      "mentions" : 476,
-      "previousSentiment" : 0.2803041322240866,
-      "scoredMentions" : 319,
-      "sentiment" : 0.2876240786100516,
+      "mentions" : 445,
+      "previousSentiment" : 0.2876240786100517,
+      "scoredMentions" : 301,
+      "sentiment" : 0.2889315884181837,
       "topArticle" : {
         "source" : "aBlogtoWatch",
-        "title" : "The Luminox Green Sea Turtle 0320 Series Watches Deliver Nature-Inspired Durability",
-        "url" : "https:\/\/www.ablogtowatch.com\/the-luminox-green-sea-turtle-0320-series-watches-deliver-nature-inspired-durability\/"
+        "title" : "Hands-On With 7 Incredible Concept Watches From Seiko's Power Design Project",
+        "url" : "https:\/\/www.ablogtowatch.com\/hands-on-with-7-incredible-concept-watches-from-seikos-power-design-project\/"
       }
     },
     {
@@ -3522,12 +3545,12 @@
           "source" : "Time and Tide"
         },
         {
-          "count" : 2,
-          "source" : "r\/MicrobrandWatches"
+          "count" : 1,
+          "source" : "Worn & Wound"
         },
         {
           "count" : 1,
-          "source" : "Worn & Wound"
+          "source" : "r\/MicrobrandWatches"
         },
         {
           "count" : 1,
@@ -3536,14 +3559,14 @@
       ],
       "id" : "serica",
       "label" : "Serica",
-      "mentions" : 6,
-      "previousSentiment" : 0.3481503754481672,
-      "scoredMentions" : 5,
-      "sentiment" : 0.4750803003585339,
+      "mentions" : 5,
+      "previousSentiment" : 0.47508030035853394,
+      "scoredMentions" : 4,
+      "sentiment" : 0.4657737502705305,
       "topArticle" : {
-        "source" : "Worn & Wound",
-        "title" : "The Time To Drive Festival Combined a Watch Fair With Car Show While Flipping the Script on Both",
-        "url" : "https:\/\/wornandwound.com\/the-time-to-drive-festival-combined-a-watch-fair-with-car-show-while-flipping-the-script-on-both\/"
+        "source" : "Time and Tide",
+        "title" : "Hublot's next big move, Grand Seiko's design secrets, and Serica's unexpected partnership",
+        "url" : "https:\/\/timeandtidewatches.com\/serica-peugeot-partnership-friday-wind-down\/"
       }
     },
     {
@@ -3578,12 +3601,17 @@
       ],
       "id" : "sinn",
       "mentions" : 14,
-      "previousSentiment" : 0.09491997110371783,
+      "previousSentiment" : 0.2355314661367486,
       "scoredMentions" : 9,
       "sentiment" : 0.23553146613674858
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Time and Tide",
           "title" : "The best TAG Heuer Aquaracers of the modern era",
@@ -3618,21 +3646,12 @@
           "source" : "Time and Tide",
           "title" : "The full circle moment for TAG Heuer's Aquaracer collection",
           "url" : "https:\/\/timeandtidewatches.com\/the-full-circle-moment-for-tag-heuers-dive-watch-collection\/"
-        },
-        {
-          "source" : "Worn & Wound",
-          "title" : "Watch Spotting in 10 of This Year’s Top Films",
-          "url" : "https:\/\/wornandwound.com\/watch-spotting-in-10-of-this-years-top-films\/"
         }
       ],
       "contributors" : [
         {
           "count" : 9,
           "source" : "Time and Tide"
-        },
-        {
-          "count" : 5,
-          "source" : "r\/Watches"
         },
         {
           "count" : 2,
@@ -3644,22 +3663,26 @@
         },
         {
           "count" : 2,
+          "source" : "r\/Watches"
+        },
+        {
+          "count" : 2,
           "source" : "r\/vintagewatches"
         },
         {
           "count" : 1,
-          "source" : "Omega Forums"
+          "source" : "Hodinkee"
         }
       ],
       "id" : "tag-heuer",
-      "mentions" : 26,
-      "previousSentiment" : 0.17830872046344443,
+      "mentions" : 24,
+      "previousSentiment" : 0.2494443681115218,
       "scoredMentions" : 14,
-      "sentiment" : 0.2494443681115218,
+      "sentiment" : 0.30690317934141487,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "The best TAG Heuer Aquaracers of the modern era",
-        "url" : "https:\/\/timeandtidewatches.com\/best-tag-heuer-aquaracers-lists\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
@@ -3687,7 +3710,7 @@
       ],
       "contributors" : [
         {
-          "count" : 16,
+          "count" : 15,
           "source" : "r\/Watches"
         },
         {
@@ -3699,12 +3722,12 @@
           "source" : "r\/casio"
         },
         {
-          "count" : 4,
-          "source" : "r\/vintagewatches"
+          "count" : 3,
+          "source" : "WatchUSeek"
         },
         {
-          "count" : 2,
-          "source" : "WatchUSeek"
+          "count" : 3,
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 2,
@@ -3712,14 +3735,14 @@
         }
       ],
       "id" : "timex",
-      "mentions" : 54,
-      "previousSentiment" : 0.205345445760317,
-      "scoredMentions" : 40,
-      "sentiment" : 0.22234526834370566,
+      "mentions" : 53,
+      "previousSentiment" : 0.22234526834370577,
+      "scoredMentions" : 39,
+      "sentiment" : 0.22605904191841292,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "aBlogtoWatch Weekly Podcast #241: An Expensive Timex, Ming-Backed Donuts, And Omega’s Secret Bond Watch",
-        "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weekly-podcast-241-an-expensive-timex-ming-backed-donuts-and-omegas-secret-bond-watch\/"
+        "source" : "Worn & Wound",
+        "title" : "Timex Launches New Divers in the Deepwater Collection",
+        "url" : "https:\/\/wornandwound.com\/timex-launches-new-divers-in-the-deepwater-collection\/"
       }
     },
     {
@@ -3771,7 +3794,7 @@
           "source" : "r\/tissot"
         },
         {
-          "count" : 19,
+          "count" : 18,
           "source" : "r\/Watches"
         },
         {
@@ -3779,7 +3802,7 @@
           "source" : "r\/affordablewatches"
         },
         {
-          "count" : 7,
+          "count" : 6,
           "source" : "r\/vintagewatches"
         },
         {
@@ -3787,15 +3810,15 @@
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 3,
-          "source" : "Omega Forums"
+          "count" : 2,
+          "source" : "Monochrome"
         }
       ],
       "id" : "tissot",
-      "mentions" : 98,
-      "previousSentiment" : 0.261094175083792,
-      "scoredMentions" : 72,
-      "sentiment" : 0.28609734519748015,
+      "mentions" : 95,
+      "previousSentiment" : 0.2860973451974801,
+      "scoredMentions" : 70,
+      "sentiment" : 0.28605938602612485,
       "topArticle" : {
         "source" : "Monochrome",
         "title" : "First Look – The Tissot PRX Powermatic 80 Gets a Blue Gradient Dial, but Only in the US",
@@ -3804,6 +3827,11 @@
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Time and Tide",
           "title" : "16 of the best watches under $5,000, for when you're spending serious cash",
@@ -3842,24 +3870,24 @@
       ],
       "contributors" : [
         {
-          "count" : 132,
+          "count" : 107,
           "source" : "r\/Tudor"
         },
         {
-          "count" : 13,
+          "count" : 12,
+          "source" : "r\/rolex"
+        },
+        {
+          "count" : 11,
           "source" : "r\/Watches"
         },
         {
-          "count" : 13,
-          "source" : "r\/rolex"
+          "count" : 8,
+          "source" : "WatchUSeek"
         },
         {
           "count" : 8,
           "source" : "r\/vintagewatches"
-        },
-        {
-          "count" : 7,
-          "source" : "WatchUSeek"
         },
         {
           "count" : 4,
@@ -3867,27 +3895,27 @@
         }
       ],
       "id" : "tudor",
-      "mentions" : 202,
-      "previousSentiment" : 0.260675617499712,
-      "scoredMentions" : 112,
-      "sentiment" : 0.26173976292162016,
+      "mentions" : 173,
+      "previousSentiment" : 0.26173976292162016,
+      "scoredMentions" : 101,
+      "sentiment" : 0.23390571861803244,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "Hands-On With New GMT-Equipped Tudor Northflag M9140G1A0U Watch",
-        "url" : "https:\/\/www.ablogtowatch.com\/hands-on-with-new-gmt-equipped-tudor-northflag-m9140g1a0u-watch\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
       "contributingArticles" : [
         {
-          "source" : "Watches by SJX",
-          "title" : "Ulysse Nardin's Freak S Purple is a Marriage of Materials",
-          "url" : "https:\/\/watchesbysjx.com\/2026\/11\/ulysse-nardin-freak-s-purple.html"
-        },
-        {
           "source" : "Monochrome",
           "title" : "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
           "url" : "https:\/\/monochrome-watches.com\/holthinrichs-x-sartory-billard-new-deco-where-art-nouveau-meets-art-deco-introducing-price\/"
+        },
+        {
+          "source" : "Watches by SJX",
+          "title" : "Ulysse Nardin's Freak S Purple is a Marriage of Materials",
+          "url" : "https:\/\/watchesbysjx.com\/2026\/11\/ulysse-nardin-freak-s-purple.html"
         }
       ],
       "contributors" : [
@@ -3914,17 +3942,22 @@
       ],
       "id" : "ulysse-nardin",
       "mentions" : 6,
-      "previousSentiment" : 0.143962798374705,
+      "previousSentiment" : 0.046504460718482764,
       "scoredMentions" : 5,
-      "sentiment" : 0.04650446071848276,
+      "sentiment" : 0.04650451957806945,
       "topArticle" : {
-        "source" : "Worn & Wound",
-        "title" : "Ulysse Nardin Introduces the Freak S Purple Enamel",
-        "url" : "https:\/\/wornandwound.com\/ulysse-nardin-introduces-the-freak-s-purple-enamel\/"
+        "source" : "Monochrome",
+        "title" : "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
+        "url" : "https:\/\/monochrome-watches.com\/holthinrichs-x-sartory-billard-new-deco-where-art-nouveau-meets-art-deco-introducing-price\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Fratello",
+          "title" : "Hands-On With The Unimatic × Massena Lab Modello Cinque UT5-G-DS",
+          "url" : "https:\/\/www.fratellowatches.com\/hands-on-unimatic-x-massena-lab-ut5-g-ds\/"
+        },
         {
           "source" : "Time and Tide",
           "title" : "New releases from Unimatic, Angelus, Ralph Lauren and more",
@@ -3939,11 +3972,6 @@
           "source" : "aBlogtoWatch",
           "title" : "UNIMATIC x Massena LAB 'Ghost Collection' 36mm Blue Cerakote Tool Watch Hands-On",
           "url" : "https:\/\/www.ablogtowatch.com\/unimatic-x-massena-lab-ghost-collection-blue-cerakote-tool-watch-hands-on\/"
-        },
-        {
-          "source" : "Fratello",
-          "title" : "Hands-On With The Unimatic × Massena Lab Modello Cinque UT5-G-DS",
-          "url" : "https:\/\/www.fratellowatches.com\/hands-on-unimatic-x-massena-lab-ut5-g-ds\/"
         }
       ],
       "contributors" : [
@@ -3971,17 +3999,32 @@
       "id" : "unimatic",
       "label" : "Unimatic",
       "mentions" : 7,
-      "previousSentiment" : -0.03793407781980941,
+      "previousSentiment" : -0.09431420119851834,
       "scoredMentions" : 5,
-      "sentiment" : -0.09431420119851837,
+      "sentiment" : -0.09431422727555043,
       "topArticle" : {
-        "source" : "Time and Tide",
-        "title" : "New releases from Unimatic, Angelus, Ralph Lauren and more",
-        "url" : "https:\/\/timeandtidewatches.com\/unimatic-angelus-ralph-lauren-last-week-in-watches\/"
+        "source" : "Fratello",
+        "title" : "Hands-On With The Unimatic × Massena Lab Modello Cinque UT5-G-DS",
+        "url" : "https:\/\/www.fratellowatches.com\/hands-on-unimatic-x-massena-lab-ut5-g-ds\/"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Monochrome",
+          "title" : "Hands-on – The Vacheron Constantin FiftySix Complete Calendar in Steel Goes Grey",
+          "url" : "https:\/\/monochrome-watches.com\/2026-vacheron-constantin-fiftysix-complete-calendar-stainless-steel-two-tone-grey-dial-4000e-review-price\/"
+        },
+        {
+          "source" : "Monochrome",
+          "title" : "Introducing – A Double-Sided Masterpiece, Vacheron Constantin Unveils the Unique Acanthus Leaves",
+          "url" : "https:\/\/monochrome-watches.com\/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves\/"
+        },
+        {
+          "source" : "Watches by SJX",
+          "title" : "Vacheron Constantin’s Latest Grand Complication Is an Exercise in Engraving",
+          "url" : "https:\/\/watchesbysjx.com\/2026\/12\/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves.html"
+        },
         {
           "source" : "Watches by SJX",
           "title" : "Vacheron Constantin's Evergreen Overseas Perpetual Calendar Opens Up",
@@ -4006,21 +4049,6 @@
           "source" : "Time and Tide",
           "title" : "Vacheron Constantin brings the “Explore All Ways Possible” showcase to its final stop in Sydney",
           "url" : "https:\/\/timeandtidewatches.com\/vacheron-constantin-explore-all-ways-possible-event\/"
-        },
-        {
-          "source" : "Time and Tide",
-          "title" : "New releases from Vacheron Constantin, Petermann Bedat, Ming and more",
-          "url" : "https:\/\/timeandtidewatches.com\/vacheron-constantin-petermann-bedat-ming-last-week-in-watches\/"
-        },
-        {
-          "source" : "Watches by SJX",
-          "title" : "Highlights: Cool Cases at Phillips Hong Kong",
-          "url" : "https:\/\/watchesbysjx.com\/2026\/11\/phillips-hong-kong-cool-cases-fall-2026.html"
-        },
-        {
-          "source" : "Watches by SJX",
-          "title" : "Stories &#038; Scarcity Triumph at Vacheron Constantin's Concours d’Elégance",
-          "url" : "https:\/\/watchesbysjx.com\/2026\/11\/vacheron-constantin-concours-delegance.html"
         }
       ],
       "contributors" : [
@@ -4051,17 +4079,22 @@
       ],
       "id" : "vacheron-constantin",
       "mentions" : 21,
-      "previousSentiment" : 0.2708069086121505,
+      "previousSentiment" : 0.2708069726816652,
       "scoredMentions" : 17,
-      "sentiment" : 0.2708069726816652,
+      "sentiment" : 0.3014726212897502,
       "topArticle" : {
-        "source" : "Fratello",
-        "title" : "The Vacheron Constantin Overseas Perpetual Calendar Ultra-Thin Skeleton Goes Pink Gold And Green",
-        "url" : "https:\/\/www.fratellowatches.com\/pink-gold-and-green-vacheron-constantin-overseas-perpetual-calendar-ultra-thin-skeleton\/"
+        "source" : "Watches by SJX",
+        "title" : "Vacheron Constantin’s Latest Grand Complication Is an Exercise in Engraving",
+        "url" : "https:\/\/watchesbysjx.com\/2026\/12\/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves.html"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Time and Tide",
           "title" : "Yema reaches for the Moon with the new Senans Grande Lune CMM.22",
@@ -4088,12 +4121,16 @@
           "source" : "aBlogtoWatch"
         },
         {
-          "count" : 1,
-          "source" : "The Watch Forum"
+          "count" : 2,
+          "source" : "WatchForum.com"
         },
         {
           "count" : 1,
-          "source" : "WatchForum.com"
+          "source" : "Hodinkee"
+        },
+        {
+          "count" : 1,
+          "source" : "The Watch Forum"
         },
         {
           "count" : 1,
@@ -4102,18 +4139,23 @@
       ],
       "id" : "yema",
       "label" : "Yema",
-      "mentions" : 9,
+      "mentions" : 11,
       "previousSentiment" : 0.302425419834908,
-      "scoredMentions" : 4,
-      "sentiment" : 0.302425419834908,
+      "scoredMentions" : 6,
+      "sentiment" : 0.3272663326247905,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "New Release: Yema Spacegraf Heure Sidérale Tourbillon Volant Limited-Edition Watch",
-        "url" : "https:\/\/www.ablogtowatch.com\/new-release-yema-spacegraf-heure-siderale-tourbillon-volant-limited-edition-watch\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     },
     {
       "contributingArticles" : [
+        {
+          "source" : "Hodinkee",
+          "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+          "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
+        },
         {
           "source" : "Time and Tide",
           "title" : "Zenith’s Chronomaster Solo Sport gets a five-course introduction in Sydney",
@@ -4148,21 +4190,16 @@
           "source" : "aBlogtoWatch",
           "title" : "aBlogtoWatch Weekly #248: Zenith And J.N. Shapiro Join Forces, The Evolution Of Solar Watches, And Studio Underd0g's Bold New Direction",
           "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weekly-248-zenith-and-j-n-shapiro-join-forces-the-evolution-of-solar-watches-and-studio-underd0gs-bold-new-direction\/"
-        },
-        {
-          "source" : "aBlogtoWatch",
-          "title" : "aBlogtoWatch Weekly Podcast #241: An Expensive Timex, Ming-Backed Donuts, And Omega’s Secret Bond Watch",
-          "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weekly-podcast-241-an-expensive-timex-ming-backed-donuts-and-omegas-secret-bond-watch\/"
         }
       ],
       "contributors" : [
         {
-          "count" : 8,
-          "source" : "r\/vintagewatches"
+          "count" : 7,
+          "source" : "aBlogtoWatch"
         },
         {
           "count" : 7,
-          "source" : "aBlogtoWatch"
+          "source" : "r\/vintagewatches"
         },
         {
           "count" : 5,
@@ -4183,17 +4220,17 @@
       ],
       "id" : "zenith",
       "mentions" : 40,
-      "previousSentiment" : 0.15224945353112734,
+      "previousSentiment" : 0.11911995821492405,
       "scoredMentions" : 28,
-      "sentiment" : 0.11911995821492408,
+      "sentiment" : 0.14874928120942446,
       "topArticle" : {
-        "source" : "aBlogtoWatch",
-        "title" : "aBlogtoWatch Weekly #248: Zenith And J.N. Shapiro Join Forces, The Evolution Of Solar Watches, And Studio Underd0g's Bold New Direction",
-        "url" : "https:\/\/www.ablogtowatch.com\/ablogtowatch-weekly-248-zenith-and-j-n-shapiro-join-forces-the-evolution-of-solar-watches-and-studio-underd0gs-bold-new-direction\/"
+        "source" : "Hodinkee",
+        "title" : "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+        "url" : "https:\/\/www.hodinkee.com\/articles\/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf"
       }
     }
   ],
-  "generatedAt" : "2026-12-18T05:55:47Z",
+  "generatedAt" : "2026-12-19T05:46:41Z",
   "schemaVersion" : 1,
   "sources" : [
     "Fratello",
